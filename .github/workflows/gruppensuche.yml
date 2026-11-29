@@ -1,4 +1,4 @@
-name: Artefakt-Eroberung
+name: Gruppensuche
 on:
   workflow_dispatch:
 permissions: {}
