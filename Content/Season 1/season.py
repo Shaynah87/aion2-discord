@@ -106,7 +106,7 @@ def format_line(line, now):
     from datetime import datetime
     date = datetime.fromisoformat(line['date'])
     result = f"{line['text']} *({date:%d.%m.%Y})*"
-    # Bei unbekannter Wartungsendzeit erst nach bestätigtem Release umstellen.
+    # Bei bekannter Release-Uhrzeit diese verwenden, sonst ab dem Folgetag.
     release_at = line.get('release_at')
     released = line.get('released', False)
     if release_at:
@@ -114,6 +114,8 @@ def format_line(line, now):
         if target.tzinfo is None:
             target = target.replace(tzinfo=now.tzinfo)
         released = released or now >= target
+    else:
+        released = released or now.date() > date.date()
     return result if released else result + ' 🔸 **Kommend**'
 
 
