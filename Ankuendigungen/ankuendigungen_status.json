@@ -135,7 +135,8 @@
     "6b06c11fef1f67b8e47700ac",
     "6b072230086d6eb2b34873a0",
     "6b07aec09b036f1605abc9ad",
-    "6b079e3763dd78f52230e0ff"
+    "6b079e3763dd78f52230e0ff",
+    "6b0ea8b0aeebab965ff06a98"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -509,6 +510,12 @@
       "hash": "81026f8cfaa70018f577d5d13295b1083e99935762ac9b951600edead367977b",
       "missing_checks": 0,
       "title": "[Mitteilung] Updates zur Ruhmeshalle und zu „Jagd auf Ludra“"
+    },
+    "6b0ea8b0aeebab965ff06a98": {
+      "discord_message_id": "1577278325095665751",
+      "hash": "74739847e1c96513acd82e5c19e3ef653802ff29ed14f3dfa120dd067e43d990",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wartungsarbeiten | 1. Dezember PST) / 2. Dezember (CET)"
     }
   }
 }
