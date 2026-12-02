@@ -59,6 +59,13 @@ CATEGORIES = (
         "color": 0x25A9A6,
     },
     {
+        "key": "daeva_paesse",
+        "title": "Daeva-Pässe",
+        "module": "Daeva-Pass/daeva_pässe.py",
+        "banner": "Daeva-Pass/daeva_pässe.png",
+        "color": 0x279B59,
+    },
+    {
         "key": "ingame_events",
         "title": "Ingame-Events",
         "module": "In-Game/ingame.py",
@@ -93,6 +100,7 @@ HALLOWEEN_MODULE = "Halloween/halloween.py"
 HELPER_CATEGORIES = (
     ("Halloween", "halloween_2026", "🎃"),
     ("Anwesenheitslisten", "anwesenheitslisten", "📅"),
+    ("Daeva-Pässe", "daeva_paesse", "📘"),
     ("Ingame-Events", "ingame_events", "⚔️"),
     ("Community-Events", "community_events", "🎉"),
     ("Twitch Drops", "twitch_drops", "🎁"),
@@ -348,6 +356,7 @@ def draw_events(image, events, top, attendance=False, category_key=None):
 
 TITLE_EFFECT_COLORS = {
     "anwesenheitslisten": (49, 133, 147),
+    "daeva_paesse": (39, 155, 89),
     "ingame_events": (35, 105, 182),
     "community_events": (181, 48, 126),
     "twitch_drops": (111, 58, 184),
