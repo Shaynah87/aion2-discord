@@ -136,7 +136,9 @@
     "6b072230086d6eb2b34873a0",
     "6b07aec09b036f1605abc9ad",
     "6b079e3763dd78f52230e0ff",
-    "6b0ea8b0aeebab965ff06a98"
+    "6b0ea8b0aeebab965ff06a98",
+    "6b0fd0004d404d0c15420acc",
+    "6b0fd0009b036f1605abc9c2"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -516,6 +518,18 @@
       "hash": "74739847e1c96513acd82e5c19e3ef653802ff29ed14f3dfa120dd067e43d990",
       "missing_checks": 0,
       "title": "[Mitteilung] Wartungsarbeiten | 1. Dezember PST) / 2. Dezember (CET)"
+    },
+    "6b0fd0004d404d0c15420acc": {
+      "discord_message_id": "1577595411047260191",
+      "hash": "7833b26af66c2f48b1e242ac78c58af99fd150a0e749edfd9ef2fa3653e9335e",
+      "missing_checks": 0,
+      "title": "[Hinweis] 2.12. (Mi.) Produktinfo zum neuen Pass"
+    },
+    "6b0fd0009b036f1605abc9c2": {
+      "discord_message_id": "1577595419385528421",
+      "hash": "9ff221dc3d047e3ed91bdf871699fa8de266f230ffb62fee527110e00a597b27",
+      "missing_checks": 0,
+      "title": "[Hinweis] 2.12. (Mi.) Info zu neuem Skin"
     }
   }
 }
