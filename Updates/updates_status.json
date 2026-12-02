@@ -7,7 +7,8 @@
     "6acf216828c7452635072da0",
     "6af42cb75963676eaed77aba",
     "6afd5b003561665cf3cbc554",
-    "6b069580e01c11ad96d8286f"
+    "6b069580e01c11ad96d8286f",
+    "6b0f5170aeebab965ff06bc1"
   ],
   "managed": {
     "6ac5e6e8fa34c1011d627b37": {
@@ -57,6 +58,12 @@
       "hash": "60f98da0fc4c39b0a94421675a8535439c9123089fa3205286abe81f2ad1c694",
       "missing_checks": 0,
       "title": "[Mitteilung] Patch Notizen | 25. Nov"
+    },
+    "6b0f5170aeebab965ff06bc1": {
+      "discord_message_id": "1577595395469475881",
+      "hash": "ad3195bc1da61ee8e08cbffb45de7be7884fcdb02eecca6ca9094df1a34ca397",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Patch Notizen | 2. Dez"
     }
   }
 }
