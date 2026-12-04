@@ -138,7 +138,8 @@
     "6b079e3763dd78f52230e0ff",
     "6b0ea8b0aeebab965ff06a98",
     "6b0fd0004d404d0c15420acc",
-    "6b0fd0009b036f1605abc9c2"
+    "6b0fd0009b036f1605abc9c2",
+    "6b128a7b970838fbfb6810aa"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -530,6 +531,12 @@
       "hash": "9ff221dc3d047e3ed91bdf871699fa8de266f230ffb62fee527110e00a597b27",
       "missing_checks": 0,
       "title": "[Hinweis] 2.12. (Mi.) Info zu neuem Skin"
+    },
+    "6b128a7b970838fbfb6810aa": {
+      "discord_message_id": "1578346572859703378",
+      "hash": "e5c488b4da4e8469b78f1980f9ecbf35413d811da6cd8932ad196dfe5c951926",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Client-Patch (Dec 4)"
     }
   }
 }
