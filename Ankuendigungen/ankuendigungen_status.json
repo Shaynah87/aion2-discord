@@ -139,7 +139,8 @@
     "6b0ea8b0aeebab965ff06a98",
     "6b0fd0004d404d0c15420acc",
     "6b0fd0009b036f1605abc9c2",
-    "6b128a7b970838fbfb6810aa"
+    "6b128a7b970838fbfb6810aa",
+    "6b134cf8eb228930af90a311"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -537,6 +538,12 @@
       "hash": "e5c488b4da4e8469b78f1980f9ecbf35413d811da6cd8932ad196dfe5c951926",
       "missing_checks": 0,
       "title": "[Mitteilung] Client-Patch (Dec 4)"
+    },
+    "6b134cf8eb228930af90a311": {
+      "discord_message_id": "1578561763081723915",
+      "hash": "477f3ae753968a25cb74fde5b1e3234c68c97dad31673173aea62164880b0e31",
+      "missing_checks": 0,
+      "title": "Konto-Einschränkungen | 4. Dezember"
     }
   }
 }
