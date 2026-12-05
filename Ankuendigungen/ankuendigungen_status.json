@@ -141,7 +141,8 @@
     "6b0fd0009b036f1605abc9c2",
     "6b128a7b970838fbfb6810aa",
     "6b134cf8eb228930af90a311",
-    "6b19b340eb228930af90a30b"
+    "6b19b340eb228930af90a30b",
+    "6b149e784acdd7e9ce42c1fb"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -551,6 +552,12 @@
       "hash": "bf22154f7ed7bd45ceb9c1684110c0ae86ee290cb9707ad7beb7b8a1d7e76dda",
       "missing_checks": 0,
       "title": "[Bekanntgabe der Gewinner] Grafikkarten-Gewinnspiel"
+    },
+    "6b149e784acdd7e9ce42c1fb": {
+      "discord_message_id": "1578916589875630212",
+      "hash": "0a9e796ea0fbb9fe6d5ffc36a2faf6975e3ef70e9e8f6ca30db98ebbd2d46c6d",
+      "missing_checks": 0,
+      "title": "Konto-Einschränkungen | 5. Dezember"
     }
   }
 }
