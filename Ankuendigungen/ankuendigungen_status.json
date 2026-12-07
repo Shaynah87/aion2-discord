@@ -143,7 +143,8 @@
     "6b134cf8eb228930af90a311",
     "6b19b340eb228930af90a30b",
     "6b149e784acdd7e9ce42c1fb",
-    "6b15eff8eb228930af90a324"
+    "6b15eff8eb228930af90a324",
+    "6b174178421a3ddd202149b9"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -565,6 +566,12 @@
       "hash": "a3a298da74bb9b54405551a4fa681d72832dc39d5cc9bd0c4adf82ca13fd9b80",
       "missing_checks": 0,
       "title": "Konto-Einschränkungen | 6. Dezember"
+    },
+    "6b174178421a3ddd202149b9": {
+      "discord_message_id": "1579645079856087071",
+      "hash": "83b1562867a3c7fbee2fddce8609568f986a4f5f734830319dc872a93d463f4a",
+      "missing_checks": 0,
+      "title": "Konto-Einschränkungen | 7. Dezember"
     }
   }
 }
