@@ -144,7 +144,8 @@
     "6b19b340eb228930af90a30b",
     "6b149e784acdd7e9ce42c1fb",
     "6b15eff8eb228930af90a324",
-    "6b174178421a3ddd202149b9"
+    "6b174178421a3ddd202149b9",
+    "6b17f140784f350278104fd2"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -572,6 +573,12 @@
       "hash": "83b1562867a3c7fbee2fddce8609568f986a4f5f734830319dc872a93d463f4a",
       "missing_checks": 0,
       "title": "Konto-Einschränkungen | 7. Dezember"
+    },
+    "6b17f140784f350278104fd2": {
+      "discord_message_id": "1579830149497753656",
+      "hash": "8a28f165157c9ac1e1a62cea1813dd4f81a6d8e29fc106da40336aca6994a1dd",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wartungsarbeiten | 8. Dezember (PST) / 9. Dezember (CET)"
     }
   }
 }
