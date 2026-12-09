@@ -148,7 +148,8 @@
     "6b17f140784f350278104fd2",
     "6b1892f8421a3ddd202149bf",
     "6b18e050321f23071b285c5d",
-    "6b191890321f23071b285bb0"
+    "6b191890321f23071b285bb0",
+    "6b17cc6607bc94fb7e97024d"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -600,6 +601,12 @@
       "hash": "434a61ef0f0d1fbd1514ab054ca9c44719b4ff97f6149b1307f288346f998231",
       "missing_checks": 0,
       "title": "[Mitteilung] Veröffentlichung des AION 2 Original Soundtracks „The Echoes of Eternity“"
+    },
+    "6b17cc6607bc94fb7e97024d": {
+      "discord_message_id": "1580313341342122145",
+      "hash": "290970dcf86484af93fc4d2a08d49d62216508f78787e530562015fbc7914b02",
+      "missing_checks": 0,
+      "title": "[Bekanntgabe der Gewinner] Ludra-Kleidungswettbewerb"
     }
   }
 }
