@@ -146,7 +146,8 @@
     "6b15eff8eb228930af90a324",
     "6b174178421a3ddd202149b9",
     "6b17f140784f350278104fd2",
-    "6b1892f8421a3ddd202149bf"
+    "6b1892f8421a3ddd202149bf",
+    "6b18e050321f23071b285c5d"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -586,6 +587,12 @@
       "hash": "82f9194956bc7d5ac2ef6b963287b3b73779b4c73e9efe1aae48ed3b4e594266",
       "missing_checks": 0,
       "title": "Konto-Einschränkungen | 8. Dezember"
+    },
+    "6b18e050321f23071b285c5d": {
+      "discord_message_id": "1580086826025222278",
+      "hash": "9fd7be083dda3747fbab43f6dead76c0e26216646b50a2c08b79da120ea0fb46",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Patch Notizen | 8. Dez (PST) / 9. Dez (MEZ)"
     }
   }
 }
