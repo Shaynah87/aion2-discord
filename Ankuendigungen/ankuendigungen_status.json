@@ -147,7 +147,8 @@
     "6b174178421a3ddd202149b9",
     "6b17f140784f350278104fd2",
     "6b1892f8421a3ddd202149bf",
-    "6b18e050321f23071b285c5d"
+    "6b18e050321f23071b285c5d",
+    "6b191890321f23071b285bb0"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -593,6 +594,12 @@
       "hash": "9fd7be083dda3747fbab43f6dead76c0e26216646b50a2c08b79da120ea0fb46",
       "missing_checks": 0,
       "title": "[Mitteilung] Patch Notizen | 8. Dez (PST) / 9. Dez (MEZ)"
+    },
+    "6b191890321f23071b285bb0": {
+      "discord_message_id": "1580147217199665263",
+      "hash": "434a61ef0f0d1fbd1514ab054ca9c44719b4ff97f6149b1307f288346f998231",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Veröffentlichung des AION 2 Original Soundtracks „The Echoes of Eternity“"
     }
   }
 }
