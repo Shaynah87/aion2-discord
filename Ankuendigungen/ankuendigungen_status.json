@@ -149,7 +149,8 @@
     "6b1892f8421a3ddd202149bf",
     "6b18e050321f23071b285c5d",
     "6b191890321f23071b285bb0",
-    "6b17cc6607bc94fb7e97024d"
+    "6b17cc6607bc94fb7e97024d",
+    "6b1a78204e6662e14249edbf"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -607,6 +608,12 @@
       "hash": "1e4181118b509780d4d8e7672c91d1e1b4de7bfea6cd6f9a8021f880b2e3d84f",
       "missing_checks": 0,
       "title": "[Bekanntgabe der Gewinner] Ludra-Kleidungswettbewerb"
+    },
+    "6b1a78204e6662e14249edbf": {
+      "discord_message_id": "1580570047452155916",
+      "hash": "65032d1c5052e06618be25f6fc4531ad5e173eaa2581736dc4594f356642bc13",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Client-Patch: 10. Dezember"
     }
   }
 }
