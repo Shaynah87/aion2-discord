@@ -16,7 +16,7 @@ EVENTS = (
         "id": "season2celebration",
         "name": "SEASON2CELEBRATION",
         "start": "2026-12-11",
-        "end": "2027-03-10T09:00:00+01:00",
+        "end": "2027-03-10T08:00:00+01:00",
         "date_label": "11.12.–10.03.27",
         "custom_id": "event:details:season2celebration",
     },
