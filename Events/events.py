@@ -181,6 +181,8 @@ def start_time(event):
 
 
 def end_time(event):
+    if not event.get("end"):
+        return datetime(9998, 12, 31, tzinfo=TIMEZONE)
     return parse_datetime(event["end"])
 
 
@@ -296,6 +298,8 @@ def display_name(event):
 def event_date_range(event):
     """Kompakter Datumsbereich ohne Uhrzeit in der Übersicht."""
     start = start_time(event)
+    if not event.get("end"):
+        return f"Seit {start:%d.%m.}"
     end = end_time(event)
     return f"{start:%d.%m.}–{end:%d.%m.}"
 
