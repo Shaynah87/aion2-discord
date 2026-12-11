@@ -150,7 +150,9 @@
     "6b18e050321f23071b285c5d",
     "6b191890321f23071b285bb0",
     "6b17cc6607bc94fb7e97024d",
-    "6b1a78204e6662e14249edbf"
+    "6b1a78204e6662e14249edbf",
+    "6b1bfad8b91033e0fd94671a",
+    "6b1c062bb91033e0fd946721"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -614,6 +616,18 @@
       "hash": "65032d1c5052e06618be25f6fc4531ad5e173eaa2581736dc4594f356642bc13",
       "missing_checks": 0,
       "title": "[Mitteilung] Client-Patch: 10. Dezember"
+    },
+    "6b1bfad8b91033e0fd94671a": {
+      "discord_message_id": "1580955007862181919",
+      "hash": "db80fbf715e4809d641d055762a72d25549b66250f7d90787e116870116b4abc",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wichtiges Update zu verschärften Maßnahmen gegen RMT"
+    },
+    "6b1c062bb91033e0fd946721": {
+      "discord_message_id": "1580955024631009281",
+      "hash": "bd597b9b71f21a72ce6efefb4d33a27376d0214bc9edbb97bcd8a0c187b63277",
+      "missing_checks": 0,
+      "title": "Saison 2 Vorschau "
     }
   }
 }
