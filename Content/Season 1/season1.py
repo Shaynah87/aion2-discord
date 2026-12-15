@@ -100,7 +100,7 @@ def nightmare(folder):
     return path
 
 
-def release_heading(release, now):
+def release_label(release, now):
     from datetime import datetime
     date = datetime.fromisoformat(release['date']).date()
     released = release.get('released', False)
@@ -112,8 +112,43 @@ def release_heading(release, now):
         released = released or now >= target
     else:
         released = released or now.date() > date
-    heading = f"**{date:%d.%m.%Y}**"
-    return heading if released else heading + ' · 🔸 **Kommend**'
+    return f"{date:%d.%m.%Y}", released
+
+
+def date_strip(release, now):
+    date, released = release_label(release, now)
+    im = Image.new('RGBA', (1200, 52), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = font(31, True)
+    suffix = '' if released else ' · KOMMEND'
+    width = d.textlength(date + suffix, font=f)
+    left = (1200 - width) / 2
+    right = left + width
+    d.line((0, 26, left-24, 26), fill='#45474c', width=2)
+    d.line((right+24, 26, 1199, 26), fill='#45474c', width=2)
+    d.text((left, 26), date, font=f, fill='#b5bac1', anchor='lm')
+    if suffix:
+        d.text((left+d.textlength(date, font=f), 26), suffix, font=f,
+               fill='#E9A34B', anchor='lm')
+    return im
+
+
+def month_with_date(folder, title, index, release, now):
+    # Erstes Datum und Monatsbanner in einem Anhang: spart Discord-Anhänge.
+    path = folder / f'month_{index:02}_banner.png'
+    with Image.open(banner(folder, title, index)) as base:
+        month = base.convert('RGBA')
+    im = Image.new('RGBA', (1200, 164), (0, 0, 0, 0))
+    im.paste(month, (0, 0))
+    im.alpha_composite(date_strip(release, now), (0, 112))
+    im.save(path)
+    return path
+
+
+def date_banner(folder, release, now, prefix):
+    path = folder / f'{prefix}_date.png'
+    date_strip(release, now).save(path)
+    return path
 
 
 def render(folder, now):
@@ -131,17 +166,19 @@ def render(folder, now):
         if not releases:
             continue
         prefix = f'month_{i:02}'
-        yield prefix + '_banner', {'content': ''}, [banner(folder, month['title'], i)]
+        yield prefix + '_banner', {'content': ''}, [month_with_date(folder, month['title'], i, releases[0][0], now)]
         for j, (release, sections) in enumerate(releases, 1):
             patch = f'{prefix}_release_{j:02}'
-            blocks = [release_heading(release, now)]
+            if j > 1:
+                yield patch + '_date', {'content': ''}, [date_banner(folder, release, now, patch)]
+            blocks = []
             part = 0
 
             def flush():
                 nonlocal part
                 if blocks:
                     part += 1
-                    body = '\n\n'.join(blocks)
+                    body = '\n'.join(blocks)
                     blocks.clear()
                     return (f'{patch}_part_{part:02}', {'content': body}, [])
 
@@ -155,7 +192,7 @@ def render(folder, now):
                 block = f'## {name}\n' + '\n'.join(quoted)
                 if len(block) > 1900:
                     raise ValueError(f'Abschnitt zu lang: {name}')
-                if len('\n\n'.join(blocks + [block])) > 1900:
+                if len('\n'.join(blocks + [block])) > 1900:
                     yield flush()
                 blocks.append(block)
                 if name == 'Albtraum':
