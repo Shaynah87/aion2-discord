@@ -120,7 +120,7 @@ def format_line(line, now):
 
 
 def render(folder, now):
-    data = json.loads((folder / 'season_data.json').read_text(encoding='utf-8'))
+    data = json.loads((folder / 'season1_data.json').read_text(encoding='utf-8'))
     yield 'season_header', {'content': ''}, [season_banner(folder, data, now)]
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
