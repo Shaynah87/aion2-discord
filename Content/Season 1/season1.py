@@ -100,55 +100,23 @@ def nightmare(folder):
     return path
 
 
-def release_label(release, now):
+def format_line(line, now):
+    if isinstance(line, str):
+        return line
     from datetime import datetime
-    date = datetime.fromisoformat(release['date']).date()
-    released = release.get('released', False)
-    release_at = release.get('release_at')
+    date = datetime.fromisoformat(line['date'])
+    result = f"{line['text']} *({date:%d.%m.%Y})*"
+    # Bei bekannter Release-Uhrzeit diese verwenden, sonst ab dem Folgetag.
+    release_at = line.get('release_at')
+    released = line.get('released', False)
     if release_at:
         target = datetime.fromisoformat(release_at)
         if target.tzinfo is None:
             target = target.replace(tzinfo=now.tzinfo)
         released = released or now >= target
     else:
-        released = released or now.date() > date
-    return f"{date:%d.%m.%Y}", released
-
-
-def date_strip(release, now):
-    date, released = release_label(release, now)
-    im = Image.new('RGBA', (1200, 52), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    f = font(31, True)
-    suffix = '' if released else ' · KOMMEND'
-    width = d.textlength(date + suffix, font=f)
-    left = (1200 - width) / 2
-    right = left + width
-    d.line((0, 26, left-24, 26), fill='#45474c', width=2)
-    d.line((right+24, 26, 1199, 26), fill='#45474c', width=2)
-    d.text((left, 26), date, font=f, fill='#b5bac1', anchor='lm')
-    if suffix:
-        d.text((left+d.textlength(date, font=f), 26), suffix, font=f,
-               fill='#E9A34B', anchor='lm')
-    return im
-
-
-def month_with_date(folder, title, index, release, now):
-    # Erstes Datum und Monatsbanner in einem Anhang: spart Discord-Anhänge.
-    path = folder / f'month_{index:02}_banner.png'
-    with Image.open(banner(folder, title, index)) as base:
-        month = base.convert('RGBA')
-    im = Image.new('RGBA', (1200, 164), (0, 0, 0, 0))
-    im.paste(month, (0, 0))
-    im.alpha_composite(date_strip(release, now), (0, 112))
-    im.save(path)
-    return path
-
-
-def date_banner(folder, release, now, prefix):
-    path = folder / f'{prefix}_date.png'
-    date_strip(release, now).save(path)
-    return path
+        released = released or now.date() > date.date()
+    return result if released else result + ' 🔸 **Kommend**'
 
 
 def render(folder, now):
@@ -157,48 +125,45 @@ def render(folder, now):
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
     for i, month in enumerate(data['months'], 1):
-        releases = []
-        for release in sorted(month['releases'], key=lambda r: r['date']):
-            sections = [(name, lines) for name, lines in release['sections']
-                        if name != 'Weitere Inhalte' and lines]
-            if sections:
-                releases.append((release, sections))
-        if not releases:
+        sections = [(name, lines) for name, lines in month['sections'] if name != 'Weitere Inhalte' and lines]
+        if not sections:
             continue
         prefix = f'month_{i:02}'
-        yield prefix + '_banner', {'content': ''}, [month_with_date(folder, month['title'], i, releases[0][0], now)]
-        for j, (release, sections) in enumerate(releases, 1):
-            patch = f'{prefix}_release_{j:02}'
-            if j > 1:
-                yield patch + '_date', {'content': ''}, [date_banner(folder, release, now, patch)]
-            blocks = []
-            part = 0
-
-            def flush():
-                nonlocal part
-                if blocks:
-                    part += 1
-                    body = '\n'.join(blocks)
-                    blocks.clear()
-                    return (f'{patch}_part_{part:02}', {'content': body}, [])
-
-            for name, lines in sections:
-                quoted = []
-                for line in lines:
-                    if line.startswith(('**', '*Wöchentlicher', '★')) or name == 'Albtraum':
-                        quoted.append('> ' + line)
-                    else:
-                        quoted.append('> • ' + line)
-                block = f'## {name}\n' + '\n'.join(quoted)
-                if len(block) > 1900:
-                    raise ValueError(f'Abschnitt zu lang: {name}')
-                if len('\n'.join(blocks + [block])) > 1900:
-                    yield flush()
-                blocks.append(block)
-                if name == 'Albtraum':
-                    yield flush()
-                    yield patch + '_albtraum', {'content': ''}, [nightmare(folder)]
+        yield prefix + '_banner', {'content': ''}, [banner(folder, month['title'], i)]
+        blocks = []
+        part = 0
+        def flush():
+            nonlocal part
             if blocks:
+                part += 1
+                body = '\n'.join(blocks)
+                blocks.clear()
+                return (f'{prefix}_part_{part:02}', {'content': body}, [])
+        for name, lines in sections:
+            is_subsection = name == 'Expedition – Schwer' and i == 1
+            quoted = []
+            for line in lines:
+                text = format_line(line, now)
+                # Untertitel, Hinweise und Sternstufen nicht doppelt markieren.
+                if text.startswith(('**', '*Wöchentlicher', '★')) or name == 'Albtraum':
+                    quoted.append('> ' + text)
+                else:
+                    quoted.append('> • ' + text)
+            if is_subsection and blocks:
+                blocks[-1] += '\n> \n> **Schwer**\n' + '\n'.join(quoted)
+                continue
+            heading = f'## {name}'
+            block = heading + '\n' + '\n'.join(quoted)
+            if len(block) > 1900:
+                raise ValueError(f'Abschnitt zu lang: {name}')
+            if len('\n'.join(blocks + [block])) > 1900:
                 yield flush()
+            blocks.append(block)
+            if name == 'Albtraum':
+                yield flush()
+                yield prefix + '_albtraum', {'content': ''}, [nightmare(folder)]
+        if blocks:
+            yield flush()
+
     if data.get('release_note'):
         yield 'release_note', {'content': '*' + data['release_note'] + '*'}, []
