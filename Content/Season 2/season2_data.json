@@ -6,7 +6,7 @@
       "title": "DEZEMBER 2026",
       "sections": [
         [
-          "Klassen",
+          "Maximalstufe & Klassen",
           [
             "**Neue Klasse**",
             {
@@ -76,37 +76,42 @@
               "show_date": false
             },
             {
-              "text": "Submerged Life Temple · Stufe 3",
-              "auto_release": false
+              "text": "*Stufe 3 folgt später.*",
+              "auto_release": false,
+              "bullet": false
             },
             {
               "text": "Mirror of Scarlet Desire · Stufen 1–2",
               "date": "2027-02-03"
             },
             {
-              "text": "Mirror of Scarlet Desire · Stufe 3",
-              "auto_release": false
+              "text": "*Stufe 3 folgt später.*",
+              "auto_release": false,
+              "bullet": false
             }
           ]
         ],
         [
           "Arkana",
           [
+            "**Neuer Arkana-Platz**",
             {
-              "text": "Sechster Arkana-Platz: Scales",
+              "text": "Scales · 6. Platz",
               "date": "2026-12-16",
               "show_date": false
             },
+            "",
+            "**Seteffekte**",
             {
               "text": "Drei neue Seteffekte",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "notes": [
+                "2er- und 4er-Seteffekte gleichzeitig nutzbar."
+              ]
             },
-            {
-              "text": "Kombination aus 2er- und 4er-Seteffekten",
-              "date": "2026-12-16",
-              "show_date": false
-            },
+            "",
+            "**Neue Attributtypen**",
             {
               "text": "Vier neue Arkana-Attributtypen",
               "date": "2027-02-03"
@@ -114,8 +119,9 @@
           ]
         ],
         [
-          "Daeva-Nion",
+          "Daevanion",
           [
+            "**Neue Tafel**",
             {
               "text": "Marchutan",
               "auto_release": false
@@ -155,19 +161,23 @@
           "Housing",
           [
             {
-              "text": "Eigenes Anwesen",
-              "date": "2027-01-13"
-            },
-            "*Kaufpreis: 1.000.000 gebundene Kinah*",
-            "Individuelle Einrichtung und Gartengestaltung",
-            "Besuch anderer Spieler möglich"
+              "text": "**Eigenes Anwesen**",
+              "date": "2027-01-13",
+              "bullet": false,
+              "notes": [
+                "Kaufpreis: 1.000.000 gebundene Kinah",
+                "Individuelle Einrichtung und Gartengestaltung",
+                "Besuch anderer Spieler möglich"
+              ]
+            }
           ]
         ],
         [
           "Ausrüstung",
           [
+            "**Neuer Ausrüstungsplatz**",
             {
-              "text": "Neuer Ausrüstungsplatz: Brosche",
+              "text": "Brosche",
               "date": "2027-01-13"
             }
           ]
@@ -179,7 +189,7 @@
               "text": "**Chalice of Muspel**",
               "date": "2027-01-27",
               "notes": [
-                "10 Spieler · geplanter Start des Raids"
+                "10 Spieler"
               ]
             },
             {
@@ -187,7 +197,8 @@
               "auto_release": false,
               "notes": [
                 "Freischaltung der einzelnen Schwierigkeitsgrade noch nicht bestätigt."
-              ]
+              ],
+              "bullet": false
             }
           ]
         ]
