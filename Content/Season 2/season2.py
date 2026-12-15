@@ -1,4 +1,4 @@
-"""Season-Roadmap: native Discord-Texte, Monatsbanner und Albtraum-Diagramm."""
+"""Season-Roadmap: native Discord-Texte, Monatsbanner und Release-Status."""
 import json
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -80,41 +80,42 @@ def banner(folder, title, index):
     return path
 
 
-def nightmare(folder):
-    path = folder / 'albtraum.png'
-    im = Image.new('RGBA', (1200, 380), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    for x, y, end in [(360, 48, 94), (360, 140, 94), (360, 240, 286), (360, 332, 286)]:
-        d.line([(x,y),(400,y),(400,end),(440,end)], fill='#92959d', width=3)
-    for y in (94,286):
-        d.line([(760,y),(800,y),(800,190),(840,190)], fill='#92959d', width=3)
-    def node(x,y,w,label,bg,fg):
-        d.rounded_rectangle((x,y-34,x+w,y+34), radius=9, fill=bg)
-        d.text((x+w/2,y),label,font=font(27,True),fill=fg,anchor='mm')
-    for y,label in zip((48,140,240,332),('Torwächter Pinopi','Rasender Feruk','Fafnirs Giftblut','Geist Giselle')):
-        node(10,y,350,label,'#33353c','#eeeeee')
-    node(440,94,320,'Festenhüter Notun','#24382d','#75C987')
-    node(440,286,320,'Mutierter Gerod','#24382d','#75C987')
-    node(840,190,350,'Zikels Schemen','#23394e','#78b5ed')
-    im.save(path)
-    return path
-
-
 def format_line(line, now):
+    """Geplante Releases beim täglichen Lauf ab 09:00 Uhr (Berlin) freigeben.
+
+    date: geplantes Veröffentlichungsdatum (ISO), optional.
+    release_at: abweichender, ausdrücklich hinterlegter Zeitpunkt, optional.
+    released: true = manuell freigegeben, auch bei unbekanntem Datum.
+    auto_release: false = keine automatische Freigabe.
+    show_date: false = nach Freigabe kein Datum (Inhalt zum Saisonstart).
+    """
     if isinstance(line, str):
         return line
-    from datetime import datetime
-    date = datetime.fromisoformat(line['date'])
-    result = f"{line['text']} *({date:%d.%m.%Y})*"
-    # Bei unbekannter Wartungsendzeit erst nach bestätigtem Release umstellen.
-    release_at = line.get('release_at')
-    released = line.get('released', False)
-    if release_at:
-        target = datetime.fromisoformat(release_at)
-        if target.tzinfo is None:
-            target = target.replace(tzinfo=now.tzinfo)
-        released = released or now >= target
-    return result if released else result + ' 🔸 **Kommend**'
+    from datetime import date, datetime, time
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo('Europe/Berlin')
+    local = now.replace(tzinfo=tz) if now.tzinfo is None else now.astimezone(tz)
+    day = date.fromisoformat(line['date']) if line.get('date') else None
+    target = None
+    if line.get('release_at'):
+        target = datetime.fromisoformat(line['release_at'])
+        target = target.replace(tzinfo=tz) if target.tzinfo is None else target.astimezone(tz)
+        if day is None:
+            day = target.date()
+    elif day:
+        target = datetime.combine(day, time(9, 0), tzinfo=tz)
+    released = bool(line.get('released', False)) or (
+        line.get('auto_release', True) and target is not None and local >= target
+    )
+    result = line['text']
+    if released:
+        if day and line.get('show_date', True):
+            result += f' *({day:%d.%m.%Y})*'
+    else:
+        if day:
+            result += f' ({day:%d.%m.%Y})'
+        result += ' 🔸 **Kommend**'
+    return result
 
 
 def render(folder, now):
@@ -142,11 +143,17 @@ def render(folder, now):
             quoted = []
             for line in lines:
                 text = format_line(line, now)
-                # Untertitel, Hinweise und Sternstufen nicht doppelt markieren.
-                if text.startswith(('**', '*Wöchentlicher', '★')) or name == 'Albtraum':
+                # Untertitel, kursive Hinweise und Sternstufen ohne Aufzählungspunkt.
+                if text == '':
+                    quoted.append('> ')
+                elif text.startswith(('**', '*', '★')) or name == 'Albtraum':
                     quoted.append('> ' + text)
                 else:
                     quoted.append('> • ' + text)
+                # Zusatzhinweise gehören direkt zum Inhalt (kein eigener Release).
+                if isinstance(line, dict):
+                    for note in line.get('notes', []):
+                        quoted.append('> *' + note + '*')
             if is_subsection and blocks:
                 blocks[-1] += '\n> \n> **Schwer**\n' + '\n'.join(quoted)
                 continue
@@ -157,9 +164,14 @@ def render(folder, now):
             if len('\n'.join(blocks + [block])) > 1900:
                 yield flush()
             blocks.append(block)
-            if name == 'Albtraum':
+            # Ein neues Albtraum-Diagramm erst verwenden, wenn es tatsächlich existiert.
+            # Keine Season-1-Bosse automatisch in Season 2 übernehmen.
+            if name == 'Albtraum' and month.get('nightmare_image'):
+                path = folder / month['nightmare_image']
+                if not path.is_file():
+                    raise FileNotFoundError(f'Albtraum-Diagramm fehlt: {path}')
                 yield flush()
-                yield prefix + '_albtraum', {'content': ''}, [nightmare(folder)]
+                yield prefix + '_albtraum', {'content': ''}, [path]
         if blocks:
             yield flush()
 
