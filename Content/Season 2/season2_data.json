@@ -6,31 +6,144 @@
       "title": "DEZEMBER 2026",
       "sections": [
         [
-          "Maximalstufe & Klassen",
+          "Klassen",
           [
             "**Neue Klasse**",
-            "Faustkämpfer"
+            {
+              "text": "Faustkämpfer",
+              "date": "2026-12-16",
+              "show_date": false,
+              "notes": [
+                "Ein fünfter kostenloser Charakterplatz wird freigeschaltet."
+              ]
+            }
+          ]
+        ],
+        [
+          "Wachstumsunterstützung",
+          [
+            {
+              "text": "Unterstützungsmissionen ab Stufe 10",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Zwei Ausrüstungssets",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Schnellabschluss regionaler Quests ab Stufe 45",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Unterstützung für bestehende Charaktere",
+              "date": "2026-12-16",
+              "show_date": false
+            }
           ]
         ],
         [
           "Expedition",
           [
-            "**Normal · Schwer**",
-            "Dying Dramata’s Nest",
-            "Cradle of Nihility"
+            "**Eroberung – Normal & Schwer**",
+            {
+              "text": "Cradle of Nihility",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Dying Dramata’s Nest",
+              "date": "2026-12-23"
+            },
+            {
+              "text": "Hall of Illusion",
+              "date": "2027-01-13"
+            },
+            {
+              "text": "Azure Breath Island",
+              "date": "2027-01-20"
+            }
           ]
         ],
         [
           "Transzendenz",
           [
-            "Submerged Life Temple · Stufen 1–4"
+            {
+              "text": "Submerged Life Temple · Stufen 1–2",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Submerged Life Temple · Stufe 3",
+              "auto_release": false
+            },
+            {
+              "text": "Mirror of Scarlet Desire · Stufen 1–2",
+              "date": "2027-02-03"
+            },
+            {
+              "text": "Mirror of Scarlet Desire · Stufe 3",
+              "auto_release": false
+            }
+          ]
+        ],
+        [
+          "Arkana",
+          [
+            {
+              "text": "Sechster Arkana-Platz: Scales",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Drei neue Seteffekte",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Kombination aus 2er- und 4er-Seteffekten",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Vier neue Arkana-Attributtypen",
+              "date": "2027-02-03"
+            }
+          ]
+        ],
+        [
+          "Daeva-Nion",
+          [
+            {
+              "text": "Marchutan",
+              "auto_release": false
+            }
           ]
         ],
         [
           "Abyss",
           [
-            "Middle Layer",
-            "Outland"
+            {
+              "text": "Überarbeitung des Abyss-Korridors",
+              "date": "2026-12-16",
+              "show_date": false
+            },
+            {
+              "text": "Middle Abyss",
+              "date": "2026-12-30",
+              "notes": [
+                "Bodenkämpfe ohne Flugmöglichkeit"
+              ]
+            },
+            {
+              "text": "Outland",
+              "date": "2026-12-30",
+              "notes": [
+                "100-Spieler-Battle-Royale ab Stufe 45"
+              ]
+            }
           ]
         ]
       ]
@@ -39,31 +152,43 @@
       "title": "JANUAR 2027",
       "sections": [
         [
-          "Behausungen",
+          "Housing",
           [
-            "Einführung des Behausungssystems",
-            "Eigene private Insel",
-            "Individuelle Einrichtung und Dekoration"
+            {
+              "text": "Eigenes Anwesen",
+              "date": "2027-01-13"
+            },
+            "*Kaufpreis: 1.000.000 gebundene Kinah*",
+            "Individuelle Einrichtung und Gartengestaltung",
+            "Besuch anderer Spieler möglich"
           ]
         ],
         [
-          "Expedition",
+          "Ausrüstung",
           [
-            "**Normal · Schwer**",
-            "Hall of Illusion",
-            "Azure Breath Island"
+            {
+              "text": "Neuer Ausrüstungsplatz: Brosche",
+              "date": "2027-01-13"
+            }
           ]
         ],
         [
           "Weihestätte",
           [
-            "Chalice of Muspel"
-          ]
-        ],
-        [
-          "Transzendenz",
-          [
-            "Mirror of Scarlet Desire"
+            {
+              "text": "**Chalice of Muspel**",
+              "date": "2027-01-27",
+              "notes": [
+                "10 Spieler · geplanter Start des Raids"
+              ]
+            },
+            {
+              "text": "Einfach · Normal · Schwer",
+              "auto_release": false,
+              "notes": [
+                "Freischaltung der einzelnen Schwierigkeitsgrade noch nicht bestätigt."
+              ]
+            }
           ]
         ]
       ]
