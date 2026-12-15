@@ -15,8 +15,19 @@ def background(folder, filename, size):
         return source.convert('RGB').resize(size, Image.Resampling.LANCZOS)
 
 
+def season_started(data, now):
+    """Saisonstart beim Content-Wechsel um 09:00 Uhr deutscher Zeit."""
+    from datetime import datetime, time
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo('Europe/Berlin')
+    local = now.replace(tzinfo=tz) if now.tzinfo is None else now.astimezone(tz)
+    start = datetime.strptime(data['period'].split('–')[0].strip(), '%d.%m.%Y').date()
+    return local >= datetime.combine(start, time(9, 0), tzinfo=tz)
+
+
 def season_banner(folder, data, now):
     from datetime import datetime
+    from zoneinfo import ZoneInfo
     from PIL import ImageFilter
     path = folder / 'season_header.png'
     with Image.open(folder.parent / 'season_banner.png') as source:
@@ -25,9 +36,11 @@ def season_banner(folder, data, now):
     title = data['title'].upper()
     period = data['period']
     start, end = (datetime.strptime(x.strip(), '%d.%m.%Y').date() for x in period.split('–'))
-    if now.date() < start:
+    tz = ZoneInfo('Europe/Berlin')
+    local = now.replace(tzinfo=tz) if now.tzinfo is None else now.astimezone(tz)
+    if not season_started(data, now):
         status, color = 'KOMMEND', '#E9A34B'
-    elif now.date() >= end:
+    elif local.date() >= end:
         status, color = 'BEENDET', '#A0A0A0'
     else:
         status, color = 'LAUFEND', '#75C987'
@@ -80,7 +93,7 @@ def banner(folder, title, index):
     return path
 
 
-def format_line(line, now):
+def format_line(line, now, show_coming=True):
     """Geplante Releases beim täglichen Lauf ab 09:00 Uhr (Berlin) freigeben.
 
     date: geplantes Veröffentlichungsdatum (ISO), optional.
@@ -112,14 +125,17 @@ def format_line(line, now):
         if day and line.get('show_date', True):
             result += f' *({day:%d.%m.%Y})*'
     else:
-        if day:
+        if day and line.get('show_date', True):
             result += f' ({day:%d.%m.%Y})'
-        result += ' 🔸 **Kommend**'
+        if show_coming:
+            result += ' 🔸 **Kommend**'
     return result
 
 
 def render(folder, now):
     data = json.loads((folder / 'season2_data.json').read_text(encoding='utf-8'))
+    show_coming = season_started(data, now)
+    print(f"Season 2 Layout v3: Kommend-Anzeige {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
     yield 'season_header', {'content': ''}, [season_banner(folder, data, now)]
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
@@ -142,11 +158,11 @@ def render(folder, now):
             is_subsection = name == 'Expedition – Schwer' and i == 1
             quoted = []
             for line in lines:
-                text = format_line(line, now)
+                text = format_line(line, now, show_coming=show_coming)
                 # Untertitel, kursive Hinweise und Sternstufen ohne Aufzählungspunkt.
                 if text == '':
                     quoted.append('> ')
-                elif text.startswith(('**', '*', '★')) or name == 'Albtraum':
+                elif (isinstance(line, dict) and line.get('bullet') is False) or text.startswith(('**', '*', '★')) or name == 'Albtraum':
                     quoted.append('> ' + text)
                 else:
                     quoted.append('> • ' + text)
