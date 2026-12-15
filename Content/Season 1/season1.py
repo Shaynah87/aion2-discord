@@ -100,23 +100,20 @@ def nightmare(folder):
     return path
 
 
-def format_line(line, now):
-    if isinstance(line, str):
-        return line
+def release_heading(release, now):
     from datetime import datetime
-    date = datetime.fromisoformat(line['date'])
-    result = f"{line['text']} *({date:%d.%m.%Y})*"
-    # Bei bekannter Release-Uhrzeit diese verwenden, sonst ab dem Folgetag.
-    release_at = line.get('release_at')
-    released = line.get('released', False)
+    date = datetime.fromisoformat(release['date']).date()
+    released = release.get('released', False)
+    release_at = release.get('release_at')
     if release_at:
         target = datetime.fromisoformat(release_at)
         if target.tzinfo is None:
             target = target.replace(tzinfo=now.tzinfo)
         released = released or now >= target
     else:
-        released = released or now.date() > date.date()
-    return result if released else result + ' 🔸 **Kommend**'
+        released = released or now.date() > date
+    heading = f"**{date:%d.%m.%Y}**"
+    return heading if released else heading + ' · 🔸 **Kommend**'
 
 
 def render(folder, now):
@@ -125,45 +122,46 @@ def render(folder, now):
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
     for i, month in enumerate(data['months'], 1):
-        sections = [(name, lines) for name, lines in month['sections'] if name != 'Weitere Inhalte' and lines]
-        if not sections:
+        releases = []
+        for release in sorted(month['releases'], key=lambda r: r['date']):
+            sections = [(name, lines) for name, lines in release['sections']
+                        if name != 'Weitere Inhalte' and lines]
+            if sections:
+                releases.append((release, sections))
+        if not releases:
             continue
         prefix = f'month_{i:02}'
         yield prefix + '_banner', {'content': ''}, [banner(folder, month['title'], i)]
-        blocks = []
-        part = 0
-        def flush():
-            nonlocal part
-            if blocks:
-                part += 1
-                body = '\n'.join(blocks)
-                blocks.clear()
-                return (f'{prefix}_part_{part:02}', {'content': body}, [])
-        for name, lines in sections:
-            is_subsection = name == 'Expedition – Schwer' and i == 1
-            quoted = []
-            for line in lines:
-                text = format_line(line, now)
-                # Untertitel, Hinweise und Sternstufen nicht doppelt markieren.
-                if text.startswith(('**', '*Wöchentlicher', '★')) or name == 'Albtraum':
-                    quoted.append('> ' + text)
-                else:
-                    quoted.append('> • ' + text)
-            if is_subsection and blocks:
-                blocks[-1] += '\n> \n> **Schwer**\n' + '\n'.join(quoted)
-                continue
-            heading = f'## {name}'
-            block = heading + '\n' + '\n'.join(quoted)
-            if len(block) > 1900:
-                raise ValueError(f'Abschnitt zu lang: {name}')
-            if len('\n'.join(blocks + [block])) > 1900:
-                yield flush()
-            blocks.append(block)
-            if name == 'Albtraum':
-                yield flush()
-                yield prefix + '_albtraum', {'content': ''}, [nightmare(folder)]
-        if blocks:
-            yield flush()
+        for j, (release, sections) in enumerate(releases, 1):
+            patch = f'{prefix}_release_{j:02}'
+            blocks = [release_heading(release, now)]
+            part = 0
 
+            def flush():
+                nonlocal part
+                if blocks:
+                    part += 1
+                    body = '\n\n'.join(blocks)
+                    blocks.clear()
+                    return (f'{patch}_part_{part:02}', {'content': body}, [])
+
+            for name, lines in sections:
+                quoted = []
+                for line in lines:
+                    if line.startswith(('**', '*Wöchentlicher', '★')) or name == 'Albtraum':
+                        quoted.append('> ' + line)
+                    else:
+                        quoted.append('> • ' + line)
+                block = f'## {name}\n' + '\n'.join(quoted)
+                if len(block) > 1900:
+                    raise ValueError(f'Abschnitt zu lang: {name}')
+                if len('\n\n'.join(blocks + [block])) > 1900:
+                    yield flush()
+                blocks.append(block)
+                if name == 'Albtraum':
+                    yield flush()
+                    yield patch + '_albtraum', {'content': ''}, [nightmare(folder)]
+            if blocks:
+                yield flush()
     if data.get('release_note'):
         yield 'release_note', {'content': '*' + data['release_note'] + '*'}, []
