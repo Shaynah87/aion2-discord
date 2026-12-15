@@ -153,7 +153,8 @@
     "6b1a78204e6662e14249edbf",
     "6b1bfad8b91033e0fd94671a",
     "6b1c062bb91033e0fd946721",
-    "6b20b066019ef1c8f01c1f32"
+    "6b20b066019ef1c8f01c1f32",
+    "6b211db04e6662e14249eed4"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -635,6 +636,12 @@
       "hash": "60677a7ac48fd6c8daa5f4b786100f9d4a88d707f7940a69b8d10c8d6d8064d8",
       "missing_checks": 0,
       "title": "[Mitteilung] Ranglistenpunkte der Transzendenz und Belohnungen der Saison 1 [Aktualisiert: 15. Dez., 1:50 Uhr PST]"
+    },
+    "6b211db04e6662e14249eed4": {
+      "discord_message_id": "1582359291988418581",
+      "hash": "a1c073a69f016280050d8eb29e3f857c5dff2e7af0f2c6eab5ea8e8089770a95",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wartungsarbeiten | 15. Dezember (PST) / 16. Dezember (CET)"
     }
   }
 }
