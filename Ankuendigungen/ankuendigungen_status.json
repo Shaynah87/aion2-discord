@@ -154,7 +154,8 @@
     "6b1bfad8b91033e0fd94671a",
     "6b1c062bb91033e0fd946721",
     "6b20b066019ef1c8f01c1f32",
-    "6b211db04e6662e14249eed4"
+    "6b211db04e6662e14249eed4",
+    "6b20953f6b945dfa374ef984"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -642,6 +643,12 @@
       "hash": "a1c073a69f016280050d8eb29e3f857c5dff2e7af0f2c6eab5ea8e8089770a95",
       "missing_checks": 0,
       "title": "[Mitteilung] Wartungsarbeiten | 15. Dezember (PST) / 16. Dezember (CET)"
+    },
+    "6b20953f6b945dfa374ef984": {
+      "discord_message_id": "1582442338523812001",
+      "hash": "25096739d60254b7ccbcb93a6a9b45afae12537717ff932b44fdbae3b0122563",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Schutzsystem für die Gruppenrekrutierung hinzugefügt"
     }
   }
 }
