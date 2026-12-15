@@ -155,7 +155,8 @@
     "6b1c062bb91033e0fd946721",
     "6b20b066019ef1c8f01c1f32",
     "6b211db04e6662e14249eed4",
-    "6b20953f6b945dfa374ef984"
+    "6b20953f6b945dfa374ef984",
+    "6b219373b5542cdeca045c76"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -649,6 +650,12 @@
       "hash": "25096739d60254b7ccbcb93a6a9b45afae12537717ff932b44fdbae3b0122563",
       "missing_checks": 0,
       "title": "[Mitteilung] Schutzsystem für die Gruppenrekrutierung hinzugefügt"
+    },
+    "6b219373b5542cdeca045c76": {
+      "discord_message_id": "1582487651775160463",
+      "hash": "fcbcd3bb57714efcde5e1eb79963730b446b1e167cc275a0864ebc0cfefffbde",
+      "missing_checks": 0,
+      "title": "Kontosanktionen | 15. Dezember"
     }
   }
 }
