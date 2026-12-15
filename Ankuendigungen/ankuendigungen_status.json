@@ -152,7 +152,8 @@
     "6b17cc6607bc94fb7e97024d",
     "6b1a78204e6662e14249edbf",
     "6b1bfad8b91033e0fd94671a",
-    "6b1c062bb91033e0fd946721"
+    "6b1c062bb91033e0fd946721",
+    "6b20b066019ef1c8f01c1f32"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -628,6 +629,12 @@
       "hash": "53dfffad36eb275d0133fc25edc84a176ab9a53b60b41dac1217db852deb1da4",
       "missing_checks": 0,
       "title": "Saison 2 Vorschau "
+    },
+    "6b20b066019ef1c8f01c1f32": {
+      "discord_message_id": "1582238508263936132",
+      "hash": "65891fa1642de4f36289f3e838fe5394ae9dd5f10ffb00a5e6dbce7dea7e0f7c",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Ranglistenpunkte der Transzendenz und Belohnungen der Saison 1"
     }
   }
 }
