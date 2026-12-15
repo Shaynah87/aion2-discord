@@ -151,13 +151,13 @@ def update_active_season(data, now, state):
         raise RuntimeError(' | '.join(errors))
 
 
-def update_season(phase, now, state, header_only=False):
+def update_season(phase, now, state):
     folder = BASE_DIR / phase['folder']
-    module = load_module(folder / 'season.py', phase['key'])
+    # season_1 -> season1.py, season_2 -> season2.py usw.
+    module_filename = phase['key'].replace('season_', 'season') + '.py'
+    module = load_module(folder / module_filename, phase['key'])
     components, files = [], []
     for part, payload, paths in module.render(folder, now):
-        if header_only and part != 'season_header':
-            break
         if payload.get('content'):
             components.append({'type': 10, 'content': payload['content']})
         for path in paths:
