@@ -5,7 +5,6 @@ CATEGORY_TITLE = "Daeva-Pässe"
 BANNER = "Daeva-Pass/daeva_pässe.png"
 
 EVENTS = (
-    {"id": "soeldner_von_ishalgen", "name": "Söldner von Ishalgen", "start": "2026-09-30", "end": "2026-12-16T08:00:00+01:00", "maintenance": True, "date_label": "30.09.–16.12.26"},
-    {"id": "schwur_der_morgenroete", "name": "Schwur der Morgenröte", "start": "2026-12-02", "end": "2026-12-16T08:00:00+01:00", "maintenance": True, "date_label": "02.12.–16.12.26"},
-    {"id": "dankesfest_der_fuelle", "name": "Dankesfest der Fülle", "start": "2026-11-25", "end": "2026-12-16T08:00:00+01:00", "maintenance": True, "date_label": "25.11.–16.12.26"},
+    {'id': 'neue_welle', 'name': 'Neue Welle', 'start': '2026-12-16', 'end': '2027-03-10', 'date_label': '16.12.2026–10.03.2027', 'custom_id': 'event:details:neue_welle', 'maintenance': True},
+    {'id': 'ruf_von_aion', 'name': 'Ruf von Aion', 'start': '2026-12-16', 'end': '2027-01-13', 'date_label': '16.12.2026–13.01.2027', 'custom_id': 'event:details:ruf_von_aion', 'maintenance': True},
 )
