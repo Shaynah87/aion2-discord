@@ -159,7 +159,10 @@
     "6b219373b5542cdeca045c76",
     "6b2231e9c94f8c730ec9a36c",
     "6b218e30b91033e0fd946873",
-    "6b17d45accd0cf6c5c70de79"
+    "6b17d45accd0cf6c5c70de79",
+    "6b222fe84e6662e14249ef38",
+    "6b222fe8792f576aeb65641a",
+    "6b222fe8792f576aeb656423"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -677,6 +680,24 @@
       "hash": "3e92873f0535d97fd811a4a438e7d8eac53f5745675548c7ba5f4b0cb3df0015",
       "missing_checks": 0,
       "title": "[Event] Community-Events im Dezember"
+    },
+    "6b222fe84e6662e14249ef38": {
+      "discord_message_id": "1582672525605740588",
+      "hash": "e71c1a1885696660c2697fc24534a91345dd8702af34e9c24e49a0726d9eec23",
+      "missing_checks": 0,
+      "title": "[Hinweis] Server-Matchmaking | 16.12. (Mi.)"
+    },
+    "6b222fe8792f576aeb65641a": {
+      "discord_message_id": "1582672532262359072",
+      "hash": "4f4a67df35d3d80e94298a469dead2a6ec25b7b5ee2de961f0bda16a4b74358a",
+      "missing_checks": 0,
+      "title": "[Mitteilung] 16. Dezember (Mi.) Event-Produktdetails"
+    },
+    "6b222fe8792f576aeb656423": {
+      "discord_message_id": "1582672534023708763",
+      "hash": "39f4b78c1f3492eeeb7d440621a31e6e8c97c75156ca23ad84087be87125dbee",
+      "missing_checks": 0,
+      "title": "[Mitteilung] 16. Dezember (Mi.) Neue Pass-Produkte"
     }
   }
 }
