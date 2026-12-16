@@ -158,7 +158,8 @@
     "6b20953f6b945dfa374ef984",
     "6b219373b5542cdeca045c76",
     "6b2231e9c94f8c730ec9a36c",
-    "6b218e30b91033e0fd946873"
+    "6b218e30b91033e0fd946873",
+    "6b17d45accd0cf6c5c70de79"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -670,6 +671,12 @@
       "hash": "e000db9a0b8b0d8964c55d29c211a385f530394bbf2f8bf68e973db11b329798",
       "missing_checks": 0,
       "title": "[Mitteilung] Gutschein zu den Feiertagen und zum Jahreswechsel 2026"
+    },
+    "6b17d45accd0cf6c5c70de79": {
+      "discord_message_id": "1582668857619906581",
+      "hash": "3e92873f0535d97fd811a4a438e7d8eac53f5745675548c7ba5f4b0cb3df0015",
+      "missing_checks": 0,
+      "title": "[Event] Community-Events im Dezember"
     }
   }
 }
