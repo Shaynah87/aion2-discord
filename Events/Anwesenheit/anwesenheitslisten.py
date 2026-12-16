@@ -5,11 +5,12 @@ CATEGORY_TITLE = "Anwesenheitslisten"
 BANNER = "Anwesenheit/anwesenheitslisten.png"
 
 EVENTS = (
-    {'id': 'atreias_ruf', 'name': 'Atreias Ruf', 'start': '2026-10-28', 'end': '2026-12-02', 'date_label': '28.10.–02.12.26', 'custom_id': 'event:details:atreias_ruf'},
-    {'id': 'taegliche_anwesenheit', 'name': 'Tägliche Anwesenheitsliste', 'start': '2026-09-30', 'end': '2026-12-16', 'date_label': '30.09.–16.12.26', 'custom_id': 'event:details:taegliche_anwesenheit'},
-    {'id': 'shugo_anwesenheit', 'name': 'Shugo-Anwesenheitsliste', 'start': '2026-09-30', 'end': '2026-12-16', 'date_label': '30.09.–16.12.26', 'custom_id': 'event:details:shugo_anwesenheit'},
-    {'id': 'reichhaltige_morgendaemmerung', 'name': 'Reichhaltige Morgendämmerung', 'start': '2026-11-25', 'end': '2026-12-16', 'date_label': '25.11.–16.12.26', 'custom_id': 'event:details:reichhaltige_morgendaemmerung', 'maintenance': True},
+    {'id': 'saison2_anwesenheit', 'name': 'Anwesenheitsliste zum Update für Saison 2', 'start': '2026-12-16', 'end': '2027-03-10', 'date_label': '16.12.2026–10.03.2027', 'custom_id': 'event:details:saison2_anwesenheit', 'maintenance': True},
+    {'id': 'chronik_zweite_reise', 'name': 'Chronik der zweiten Reise', 'start': '2026-12-16', 'end': '2027-01-20', 'date_label': '16.12.2026–20.01.2027', 'custom_id': 'event:details:chronik_zweite_reise', 'maintenance': True},
+    {'id': 'wundervoller_winter', 'name': 'Beginn eines wundervollen Winters', 'start': '2026-12-16', 'end': '2027-01-06', 'date_label': '16.12.2026–06.01.2027', 'custom_id': 'event:details:wundervoller_winter', 'maintenance': True},
+    {'id': 'frohes_winterfest', 'name': 'Frohes Winterfest', 'start': '2026-12-16', 'end': '2026-12-30', 'date_label': '16.12.2026–30.12.2026', 'custom_id': 'event:details:frohes_winterfest', 'maintenance': True},
 )
+
 
 
 def buttons():
