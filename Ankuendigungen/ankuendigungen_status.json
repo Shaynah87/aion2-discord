@@ -163,7 +163,8 @@
     "6b222fe84e6662e14249ef38",
     "6b222fe8792f576aeb65641a",
     "6b222fe8792f576aeb656423",
-    "6b224500792f576aeb656455"
+    "6b224500792f576aeb656455",
+    "6b2147e04e6662e14249edc4"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -705,6 +706,12 @@
       "hash": "04e1e45505fb179c85ba127e89fc139daf1f7cdb7c29de94f77f943e8886cb88",
       "missing_checks": 0,
       "title": "[Hinweis] 16. Dezember (Mi.) Neue Skin-Produkte"
+    },
+    "6b2147e04e6662e14249edc4": {
+      "discord_message_id": "1582751848828248096",
+      "hash": "d506841dddd2de761b96050a1329bcfd8390ce5c13e1d50ebf527d9561e4068b",
+      "missing_checks": 0,
+      "title": "Twitch-Drops: 16. Dezember – 5. Januar (PST)"
     }
   }
 }
