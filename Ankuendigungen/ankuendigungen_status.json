@@ -162,7 +162,8 @@
     "6b17d45accd0cf6c5c70de79",
     "6b222fe84e6662e14249ef38",
     "6b222fe8792f576aeb65641a",
-    "6b222fe8792f576aeb656423"
+    "6b222fe8792f576aeb656423",
+    "6b224500792f576aeb656455"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -698,6 +699,12 @@
       "hash": "39f4b78c1f3492eeeb7d440621a31e6e8c97c75156ca23ad84087be87125dbee",
       "missing_checks": 0,
       "title": "[Mitteilung] 16. Dezember (Mi.) Neue Pass-Produkte"
+    },
+    "6b224500792f576aeb656455": {
+      "discord_message_id": "1582699079799148636",
+      "hash": "04e1e45505fb179c85ba127e89fc139daf1f7cdb7c29de94f77f943e8886cb88",
+      "missing_checks": 0,
+      "title": "[Hinweis] 16. Dezember (Mi.) Neue Skin-Produkte"
     }
   }
 }
