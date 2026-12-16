@@ -156,7 +156,9 @@
     "6b20b066019ef1c8f01c1f32",
     "6b211db04e6662e14249eed4",
     "6b20953f6b945dfa374ef984",
-    "6b219373b5542cdeca045c76"
+    "6b219373b5542cdeca045c76",
+    "6b2231e9c94f8c730ec9a36c",
+    "6b218e30b91033e0fd946873"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -656,6 +658,18 @@
       "hash": "fcbcd3bb57714efcde5e1eb79963730b446b1e167cc275a0864ebc0cfefffbde",
       "missing_checks": 0,
       "title": "Kontosanktionen | 15. Dezember"
+    },
+    "6b2231e9c94f8c730ec9a36c": {
+      "discord_message_id": "1582653727666610198",
+      "hash": "87fdb9abb41ddafb95c91aad5cf9dbadab5dd7ba4ee3db3d306de48068ebbea3",
+      "missing_checks": 0,
+      "title": "[Hinweis] Informationen zur Dienststörung bei PURPLE"
+    },
+    "6b218e30b91033e0fd946873": {
+      "discord_message_id": "1582653735107301427",
+      "hash": "e000db9a0b8b0d8964c55d29c211a385f530394bbf2f8bf68e973db11b329798",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Gutschein zu den Feiertagen und zum Jahreswechsel 2026"
     }
   }
 }
