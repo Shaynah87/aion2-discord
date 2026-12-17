@@ -198,8 +198,10 @@ def quote_section(lines, name, now, show_coming):
 
 def render(folder, now):
     data = json.loads((folder / 'season2_data.json').read_text(encoding='utf-8'))
+    if data.get('layout_revision') != 6:
+        raise ValueError('Season 2: falsche JSON-Version. Bitte season2.py und season2_data.json gemeinsam aktualisieren (Layout v6).')
     show_coming = season_started(data, now)
-    print(f"Season 2 Layout v5: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
+    print(f"Season 2 Layout v6: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
     yield 'season_header', {'content': ''}, [season_banner(folder, data, now)]
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
