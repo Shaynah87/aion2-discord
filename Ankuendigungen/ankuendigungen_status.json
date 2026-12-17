@@ -165,7 +165,8 @@
     "6b222fe8792f576aeb656423",
     "6b224500792f576aeb656455",
     "6b2147e04e6662e14249edc4",
-    "6b21665a03e3ccd0832496a3"
+    "6b21665a03e3ccd0832496a3",
+    "6b2299f3d4b102091101fc07"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -719,6 +720,12 @@
       "hash": "060d6d2e4f699ea3860b9b3e6e3774276609a9022a7f10a840853b083c5fe3ca",
       "missing_checks": 0,
       "title": "Bekannte Probleme in Saison 2 [Aktualisiert: 16. Dez., 5:30 Uhr PST]"
+    },
+    "6b2299f3d4b102091101fc07": {
+      "discord_message_id": "1582948187822489631",
+      "hash": "e533da8e7e6428ed8d01109430f3683c72efbd2b8c154c82e1e53908ee1a75ea",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Temporäre Wartung | 16. Dezember (PST) / 17. Dezember (CET)"
     }
   }
 }
