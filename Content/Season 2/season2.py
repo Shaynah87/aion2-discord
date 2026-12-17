@@ -84,11 +84,20 @@ def season_banner(folder, data, now):
     return path
 
 
-def banner(folder, title, index):
+def banner(folder, title, index, coming=False):
     path = folder / f'month_{index:02}_banner.png'
-    im = Image.new('RGB', (1200, 100), '#292b2f')
+    # Gleiche Monatsbanner-Optik, bei kommenden Monaten mit zweiter Zeile.
+    height = 140 if coming else 100
+    im = Image.new('RGB', (1200, height), '#292b2f')
     d = ImageDraw.Draw(im)
-    d.text((600, 50), title, font=font(39, True), fill='#f2f3f5', anchor='mm')
+    d.text((600, 46 if coming else 50), title, font=font(39, True), fill='#f2f3f5', anchor='mm')
+    if coming:
+        f = font(27, True)
+        label = 'Kommend'
+        d.text((600, 99), label, font=f, fill='#d9d9d5', anchor='mm')
+        half = d.textlength(label, font=f) / 2
+        for x in (600-half-28, 600+half+28):
+            d.polygon([(x, 91), (x+8, 99), (x, 107), (x-8, 99)], fill='#E9A34B')
     im.save(path)
     return path
 
@@ -196,12 +205,35 @@ def quote_section(lines, name, now, show_coming):
     return output
 
 
+def month_started(month, data, now):
+    """Erster freigegebener Inhalt mit Termin im betreffenden Monat.
+
+    Auch Ergänzungen in früheren Kategorien zählen; Hinweise nicht.
+    Bei unbestätigten Terminen wird nicht automatisch freigegeben.
+    """
+    names = ('JANUAR', 'FEBRUAR', 'MÄRZ', 'APRIL', 'MAI', 'JUNI',
+             'JULI', 'AUGUST', 'SEPTEMBER', 'OKTOBER', 'NOVEMBER', 'DEZEMBER')
+    name, year = month['title'].strip().upper().rsplit(' ', 1)
+    target_month = (int(year), names.index(name) + 1)
+    for group in data['months']:
+        for section_name, lines in group['sections']:
+            if section_name == 'Weitere Inhalte':
+                continue
+            for line in lines:
+                if not isinstance(line, dict) or line.get('kind') == 'info':
+                    continue
+                day, released = release_status(line, now)
+                if day and (day.year, day.month) == target_month and released:
+                    return True
+    return False
+
+
 def render(folder, now):
     data = json.loads((folder / 'season2_data.json').read_text(encoding='utf-8'))
     if data.get('layout_revision') != 6:
         raise ValueError('Season 2: falsche JSON-Version. Bitte season2.py und season2_data.json gemeinsam aktualisieren (Layout v6).')
     show_coming = season_started(data, now)
-    print(f"Season 2 Layout v6: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
+    print(f"Season 2 Layout v6.2: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
     yield 'season_header', {'content': ''}, [season_banner(folder, data, now)]
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
@@ -210,7 +242,10 @@ def render(folder, now):
         if not sections:
             continue
         prefix = f'month_{i:02}'
-        yield prefix + '_banner', {'content': ''}, [banner(folder, month['title'], i)]
+        # Ein gemeinsamer Status im Monatsbanner bis zum ersten Release.
+        month_coming = show_coming and not month_started(month, data, now)
+        yield prefix + '_banner', {'content': ''}, [banner(folder, month['title'], i, coming=month_coming)]
+        section_coming = show_coming and not month_coming
         blocks = []
         part = 0
         def flush():
@@ -222,7 +257,7 @@ def render(folder, now):
                 return (f'{prefix}_part_{part:02}', {'content': body}, [])
         for name, lines in sections:
             is_subsection = name == 'Expedition – Schwer' and i == 1
-            quoted = quote_section(lines, name, now, show_coming)
+            quoted = quote_section(lines, name, now, section_coming)
             if is_subsection and blocks:
                 blocks[-1] += '\n> \n> **Schwer**\n' + '\n'.join(quoted)
                 continue
