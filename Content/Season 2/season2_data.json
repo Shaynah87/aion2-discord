@@ -23,35 +23,57 @@
         [
           "Wachstumsunterstützung",
           [
+            "**Unterstützungsprogramme**",
             {
-              "text": "Unterstützungsmissionen ab Stufe 10",
+              "text": "Der aufregende erste Schritt · ab Stufe 10",
               "date": "2026-12-16",
               "show_date": false,
               "released": true
             },
             {
-              "text": "Zwei Ausrüstungssets",
+              "text": "Abheben · ab Stufe 45",
               "date": "2026-12-16",
               "show_date": false,
               "released": true
             },
             {
-              "text": "Schnellabschluss regionaler Quests ab Stufe 45",
+              "text": "Langsam, aber sicher · ab Stufe 45",
               "date": "2026-12-16",
               "show_date": false,
-              "released": true
+              "released": true,
+              "notes": [
+                "Langsam, aber sicher erfordert eine aktive Mitgliedschaft.",
+                "Jedes Programm einmal pro Account aktivierbar.",
+                "Unterstützung für neue und bestehende Charaktere, inklusive Ausrüstungssets und Express-Gutscheinen."
+              ]
             },
+            "",
+            "**Sprösslingsabzeichen**",
             {
-              "text": "Unterstützung für bestehende Charaktere",
+              "text": "*Zusätzliche Dungeon-Belohnungen beim gemeinsamen Spielen mit Sprösslingen*",
               "date": "2026-12-16",
               "show_date": false,
-              "released": true
+              "released": true,
+              "bullet": false
             }
           ]
         ],
         [
           "Expedition",
           [
+            {
+              "text": "*Garantierte Belohnungspunkte für Normal und Schwer werden zusammengeführt. Od wird über Kubusbelohnungen vergeben.*",
+              "kind": "info",
+              "bullet": false
+            },
+            "**Erkundung**",
+            {
+              "text": "Wiege des Nichts",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            "",
             "**Eroberung – Normal & Schwer**",
             {
               "text": "Wiege des Nichts",
@@ -77,13 +99,33 @@
           "Transzendenz",
           [
             {
-              "text": "Versunkener Lebenstempel · Stufen 1–2",
+              "text": "*Gemeinsame garantierte Belohnungspunkte je Dungeon über alle Schwierigkeitsstufen.*",
+              "kind": "info",
+              "bullet": false
+            },
+            "**Bestehende Transzendenzen**",
+            {
+              "text": "Zersplitterter Arkanis · Stufen 1–2",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Forschungsbasis Deus · Stufen 1–2",
               "date": "2026-12-16",
               "show_date": false,
               "released": true,
               "notes": [
-                "Stufe 3 folgt später."
+                "Die bisherigen Stufen 1–4 wurden auf Stufen 1–2 reduziert."
               ]
+            },
+            "",
+            "**Neue Transzendenz**",
+            {
+              "text": "Versunkener Lebenstempel · Stufen 1–3",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
             },
             {
               "text": "Roter Spiegel des Verlangens · Stufen 1–2",
@@ -91,6 +133,132 @@
               "notes": [
                 "Stufe 3 folgt später."
               ]
+            }
+          ]
+        ],
+        [
+          "Albtraum",
+          [
+            {
+              "text": "Traumebene II",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Alle Stufen der Traumebene I sind jetzt direkt zugänglich.",
+                "In Traumebene II müssen die Stufen weiterhin nacheinander freigeschaltet werden."
+              ],
+              "bullet": false
+            }
+          ]
+        ],
+        [
+          "Wachstumsdungeon",
+          [
+            {
+              "text": "*Ehemals Täglicher Dungeon.*",
+              "kind": "info",
+              "bullet": false
+            },
+            "**Aszensusritus**",
+            {
+              "text": "Altar der Albträume",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Sanktuarium des Hasses",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "**Schwierigkeit:** Einfach · Mittel · Schwer · Extrem",
+              "kind": "info",
+              "bullet": false
+            },
+            {
+              "text": "*Jetzt im Wachstumsdungeon. Wöchentlich drei Teilnahmen pro Server.*",
+              "kind": "info",
+              "bullet": false
+            }
+          ]
+        ],
+        [
+          "Schlachtfeld",
+          [
+            {
+              "text": "Schneefeld des schlummernden Sturms",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Strategisches Schlachtfeld zur Flaggeneroberung.",
+                "Ersetzt die Wiege der Odsplitter."
+              ]
+            }
+          ]
+        ],
+        [
+          "Shugofesta",
+          [
+            "**Neue Spielmodi**",
+            {
+              "text": "Achtung, Absturzgefahr",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Shugo-Plopp-Party",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Beschütze die Shugo-Händler wurde entfernt."
+              ]
+            }
+          ]
+        ],
+        [
+          "Weihestätte",
+          [
+            {
+              "text": "**Abgrundsveredelung: Ludra**",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Einfach jetzt ohne Raserei-Zeit."
+              ],
+              "bullet": false
+            },
+            {
+              "text": "Einfach · Normal · Schwer",
+              "kind": "info",
+              "bullet": false
+            },
+            {
+              "text": "*Gemeinsame garantierte Belohnungspunkte für alle Schwierigkeitsgrade.*",
+              "kind": "info",
+              "bullet": false
+            },
+            "",
+            {
+              "text": "**Kelch von Muspel**",
+              "date": "2027-01-27",
+              "notes": [
+                "10 Spieler"
+              ]
+            },
+            {
+              "text": "Einfach · Normal · Schwer",
+              "notes": [
+                "Freischaltung der Schwierigkeitsgrade wird separat angekündigt."
+              ],
+              "bullet": false,
+              "kind": "info"
             }
           ]
         ],
@@ -116,6 +284,14 @@
               "released": true
             },
             "",
+            "**Fähigkeitsumverteilung**",
+            {
+              "text": "Umverteilung von Fähigkeiten bei vollständig verbesserten +5 Arkana",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            "",
             "**Neue Attributtypen**",
             {
               "text": "Vier neue Arkana-Attributtypen",
@@ -136,6 +312,68 @@
           ]
         ],
         [
+          "Ausrüstung",
+          [
+            "**Legendäre Ausrüstung**",
+            {
+              "text": "Set des Uralten Naturgeists",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Weitere Set-Teile folgen mit neuen Expeditionen."
+              ]
+            },
+            {
+              "text": "Set des Edlen Drachen",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Set des Gehörnten Drachen",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Set des Strahlenden Edlen Drachen",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Set des Strahlenden Gehörnten Drachen",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            "",
+            "**Hochwertiger Transfer**",
+            {
+              "text": "*Transfer von einzigartiger auf legendäre Ausrüstung möglich.*",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "bullet": false
+            },
+            "",
+            "**Seelenbindung**",
+            {
+              "text": "Auto-Konsonanz",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            "",
+            "**Neuer Ausrüstungsplatz**",
+            {
+              "text": "Brosche",
+              "date": "2027-01-13"
+            }
+          ]
+        ],
+        [
           "Abyss",
           [
             {
@@ -145,6 +383,16 @@
               "released": true,
               "notes": [
                 "Zugang über die eigene Fraktionsbasis · Belohnungen aus Truhen."
+              ]
+            },
+            {
+              "text": "Abyss-Rangliste",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Erste Hälfte: 16.12.2026 – 27.01.2027",
+                "Zweite Hälfte: 27.01.2027 – 10.03.2027"
               ]
             },
             {
@@ -162,8 +410,101 @@
               ]
             }
           ]
+        ],
+        [
+          "Ranglisten",
+          [
+            "**Wöchentliche Ranglistenbelohnungen**",
+            {
+              "text": "Arena der Stille",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Arena der Kooperation",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Abyss",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Transzendenz",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Albtraum",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Belohnungen nach der wöchentlichen Serverwartung."
+              ]
+            }
+          ]
+        ],
+        [
+          "Handel",
+          [
+            "**Tauschbörse & Welt-Tauschbörse**",
+            {
+              "text": "*Neues Preisbegrenzungssystem auf Basis durchschnittlicher Transaktionspreise.*",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true,
+              "bullet": false
+            }
+          ]
+        ],
+        [
+          "Berüchtigte Feld-Monster",
+          [
+            {
+              "text": "Neue wöchentliche Missionen",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            }
+          ]
+        ],
+        [
+          "Versteckte Kuben",
+          [
+            {
+              "text": "Zugang ab Stufe 45",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            },
+            {
+              "text": "Neue Belohnungen",
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
+            }
+          ]
         ]
-      ]
+      ],
+      "nightmare": {
+        "entry": [
+          "Mutierter Ulgorn",
+          "Seelenernter Rathman",
+          "Scharfaulak",
+          "Versiegelter Sura"
+        ],
+        "middle": [
+          "Wütende Reda",
+          "Gefängniswärter Santras"
+        ],
+        "final": "Kaisinels Illusion"
+      }
     },
     {
       "title": "JANUAR 2027",
@@ -182,40 +523,10 @@
               ]
             }
           ]
-        ],
-        [
-          "Ausrüstung",
-          [
-            "**Neuer Ausrüstungsplatz**",
-            {
-              "text": "Brosche",
-              "date": "2027-01-13"
-            }
-          ]
-        ],
-        [
-          "Weihestätte",
-          [
-            {
-              "text": "**Kelch von Muspel**",
-              "date": "2027-01-27",
-              "notes": [
-                "10 Spieler"
-              ]
-            },
-            {
-              "text": "Einfach · Normal · Schwer",
-              "notes": [
-                "Freischaltung der einzelnen Schwierigkeitsgrade noch nicht bestätigt."
-              ],
-              "bullet": false,
-              "kind": "info"
-            }
-          ]
         ]
       ]
     }
   ],
   "release_note": "Änderungen an Inhalten und Veröffentlichungsterminen vorbehalten.",
-  "layout_revision": 6
+  "layout_revision": 7
 }
