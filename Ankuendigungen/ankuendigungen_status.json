@@ -166,7 +166,8 @@
     "6b224500792f576aeb656455",
     "6b2147e04e6662e14249edc4",
     "6b21665a03e3ccd0832496a3",
-    "6b2299f3d4b102091101fc07"
+    "6b2299f3d4b102091101fc07",
+    "6b2358eb8df10071f94e5557"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -726,6 +727,12 @@
       "hash": "e533da8e7e6428ed8d01109430f3683c72efbd2b8c154c82e1e53908ee1a75ea",
       "missing_checks": 0,
       "title": "[Mitteilung] Temporäre Wartung | 16. Dezember (PST) / 17. Dezember (CET)"
+    },
+    "6b2358eb8df10071f94e5557": {
+      "discord_message_id": "1582966963037143061",
+      "hash": "9423161cf4b45e4b42bbc9db35478e577b77e45d7c106d515e51f9180d830e00",
+      "missing_checks": 0,
+      "title": "[Mitteilung] EU-Serverleistung | 16. Dezember"
     }
   }
 }
