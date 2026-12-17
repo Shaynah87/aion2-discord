@@ -14,7 +14,7 @@
               "date": "2026-12-16",
               "show_date": false,
               "notes": [
-                "Ein fünfter kostenloser Charakterplatz steht zur Verfügung."
+                "5. Charakterplatz kostenlos."
               ],
               "released": true
             }
@@ -23,7 +23,7 @@
         [
           "Wachstumsunterstützung",
           [
-            "**Unterstützungsprogramme**",
+            "**Programme**",
             {
               "text": "Der aufregende erste Schritt · ab Stufe 10",
               "date": "2026-12-16",
@@ -42,15 +42,15 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Langsam, aber sicher erfordert eine aktive Mitgliedschaft.",
-                "Jedes Programm einmal pro Account aktivierbar.",
-                "Unterstützung für neue und bestehende Charaktere, inklusive Ausrüstungssets und Express-Gutscheinen."
+                "Aktive Mitgliedschaft für „Langsam, aber sicher“.",
+                "Je einmal pro Account.",
+                "Für neue & bestehende Charaktere: Ausrüstungssets und Express-Gutscheine."
               ]
             },
             "",
             "**Sprösslingsabzeichen**",
             {
-              "text": "*Zusätzliche Dungeon-Belohnungen beim gemeinsamen Spielen mit Sprösslingen*",
+              "text": "*Bonusbelohnungen in Dungeons mit Sprösslingen.*",
               "date": "2026-12-16",
               "show_date": false,
               "released": true,
@@ -62,7 +62,7 @@
           "Expedition",
           [
             {
-              "text": "*Garantierte Belohnungspunkte für Normal und Schwer werden zusammengeführt. Od wird über Kubusbelohnungen vergeben.*",
+              "text": "*Gemeinsame Belohnungspunkte (Normal/Schwer); Od im Kubus.*",
               "kind": "info",
               "bullet": false
             },
@@ -99,11 +99,11 @@
           "Transzendenz",
           [
             {
-              "text": "*Gemeinsame garantierte Belohnungspunkte je Dungeon über alle Schwierigkeitsstufen.*",
+              "text": "*Garantierte Belohnungspunkte je Dungeon stufenübergreifend.*",
               "kind": "info",
               "bullet": false
             },
-            "**Bestehende Transzendenzen**",
+            "**Bestehend**",
             {
               "text": "Zersplitterter Arkanis · Stufen 1–2",
               "date": "2026-12-16",
@@ -116,11 +116,11 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Die bisherigen Stufen 1–4 wurden auf Stufen 1–2 reduziert."
+                "Von 4 auf 2 Stufen reduziert."
               ]
             },
             "",
-            "**Neue Transzendenz**",
+            "**Neu**",
             {
               "text": "Versunkener Lebenstempel · Stufen 1–3",
               "date": "2026-12-16",
@@ -145,8 +145,8 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Alle Stufen der Traumebene I sind jetzt direkt zugänglich.",
-                "In Traumebene II müssen die Stufen weiterhin nacheinander freigeschaltet werden."
+                "Traumebene I: alle Stufen direkt zugänglich.",
+                "Traumebene II: Stufen einzeln freischalten."
               ],
               "bullet": false
             }
@@ -179,7 +179,7 @@
               "bullet": false
             },
             {
-              "text": "*Jetzt im Wachstumsdungeon. Wöchentlich drei Teilnahmen pro Server.*",
+              "text": "*Jetzt hier: 3 Teilnahmen pro Server/Woche.*",
               "kind": "info",
               "bullet": false
             }
@@ -194,7 +194,7 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Strategisches Schlachtfeld zur Flaggeneroberung.",
+                "Flaggeneroberung.",
                 "Ersetzt die Wiege der Odsplitter."
               ]
             }
@@ -216,7 +216,7 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Beschütze die Shugo-Händler wurde entfernt."
+                "Entfernt: Beschütze die Shugo-Händler."
               ]
             }
           ]
@@ -230,7 +230,7 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Einfach jetzt ohne Raserei-Zeit."
+                "Einfach ohne Raserei-Zeit."
               ],
               "bullet": false
             },
@@ -240,7 +240,7 @@
               "bullet": false
             },
             {
-              "text": "*Gemeinsame garantierte Belohnungspunkte für alle Schwierigkeitsgrade.*",
+              "text": "*Garantierte Belohnungspunkte modusübergreifend.*",
               "kind": "info",
               "bullet": false
             },
@@ -255,7 +255,7 @@
             {
               "text": "Einfach · Normal · Schwer",
               "notes": [
-                "Freischaltung der Schwierigkeitsgrade wird separat angekündigt."
+                "Modustermine folgen separat."
               ],
               "bullet": false,
               "kind": "info"
@@ -279,14 +279,14 @@
               "date": "2026-12-16",
               "show_date": false,
               "notes": [
-                "2er- und 4er-Seteffekte gleichzeitig nutzbar."
+                "2er- & 4er-Seteffekte kombinierbar."
               ],
               "released": true
             },
             "",
             "**Fähigkeitsumverteilung**",
             {
-              "text": "Umverteilung von Fähigkeiten bei vollständig verbesserten +5 Arkana",
+              "text": "Fähigkeiten bei Arkana +5 umverteilbar",
               "date": "2026-12-16",
               "show_date": false,
               "released": true
@@ -294,7 +294,7 @@
             "",
             "**Neue Attributtypen**",
             {
-              "text": "Vier neue Arkana-Attributtypen",
+              "text": "Vier neue Attributtypen",
               "date": "2027-02-03"
             }
           ]
@@ -321,7 +321,7 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Weitere Set-Teile folgen mit neuen Expeditionen."
+                "Weitere Setteile in neuen Expeditionen."
               ]
             },
             {
@@ -351,7 +351,7 @@
             "",
             "**Hochwertiger Transfer**",
             {
-              "text": "*Transfer von einzigartiger auf legendäre Ausrüstung möglich.*",
+              "text": "*Einzigartige → legendäre Ausrüstung.*",
               "date": "2026-12-16",
               "show_date": false,
               "released": true,
@@ -382,7 +382,7 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Zugang über die eigene Fraktionsbasis · Belohnungen aus Truhen."
+                "Zugang: Fraktionsbasis; Belohnungen: Truhen."
               ]
             },
             {
@@ -391,8 +391,8 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Erste Hälfte: 16.12.2026 – 27.01.2027",
-                "Zweite Hälfte: 27.01.2027 – 10.03.2027"
+                "Phase 1: 16.12.2026–27.01.2027",
+                "Phase 2: 27.01.2027–10.03.2027"
               ]
             },
             {
@@ -445,7 +445,7 @@
               "show_date": false,
               "released": true,
               "notes": [
-                "Belohnungen nach der wöchentlichen Serverwartung."
+                "Belohnungen nach der Wochenwartung."
               ]
             }
           ]
@@ -455,7 +455,7 @@
           [
             "**Tauschbörse & Welt-Tauschbörse**",
             {
-              "text": "*Neues Preisbegrenzungssystem auf Basis durchschnittlicher Transaktionspreise.*",
+              "text": "*Preisgrenzen nach durchschnittlichen Transaktionspreisen.*",
               "date": "2026-12-16",
               "show_date": false,
               "released": true,
@@ -518,8 +518,8 @@
               "bullet": false,
               "notes": [
                 "Kaufpreis: 1.000.000 gebundene Kinah",
-                "Individuelle Einrichtung und Gartengestaltung",
-                "Besuch anderer Spieler möglich"
+                "Einrichtung & Gartengestaltung",
+                "Besuche anderer Spieler möglich"
               ]
             }
           ]
@@ -527,6 +527,6 @@
       ]
     }
   ],
-  "release_note": "Änderungen an Inhalten und Veröffentlichungsterminen vorbehalten.",
+  "release_note": "Inhalte und Termine können sich ändern.",
   "layout_revision": 7
 }
