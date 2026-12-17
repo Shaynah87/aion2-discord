@@ -102,6 +102,30 @@ def banner(folder, title, index, coming=False):
     return path
 
 
+def nightmare(folder, bosses):
+    """Traumebene II: Season-1-Layout mit den deutschen Bossnamen aus dem Spiel."""
+    path = folder / 'albtraum.png'
+    im = Image.new('RGBA', (1200, 380), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for x, y, end in [(360, 48, 94), (360, 140, 94), (360, 240, 286), (360, 332, 286)]:
+        d.line([(x,y),(400,y),(400,end),(440,end)], fill='#92959d', width=3)
+    for y in (94,286):
+        d.line([(760,y),(800,y),(800,190),(840,190)], fill='#92959d', width=3)
+    def node(x,y,w,label,bg,fg):
+        d.rounded_rectangle((x,y-34,x+w,y+34), radius=9, fill=bg)
+        size = 27
+        while d.textlength(label, font=font(size,True)) > w-20 and size > 14:
+            size -= 1
+        d.text((x+w/2,y),label,font=font(size,True),fill=fg,anchor='mm')
+    for y,label in zip((48,140,240,332),bosses['entry']):
+        node(10,y,350,label,'#33353c','#eeeeee')
+    for y,label in zip((94,286),bosses['middle']):
+        node(440,y,320,label,'#24382d','#75C987')
+    node(840,190,350,bosses['final'],'#23394e','#78b5ed')
+    im.save(path)
+    return path
+
+
 def release_status(line, now):
     """Return (release date, released). Plain text and info have no release status."""
     if isinstance(line, str) or line.get('kind') == 'info':
@@ -230,10 +254,10 @@ def month_started(month, data, now):
 
 def render(folder, now):
     data = json.loads((folder / 'season2_data.json').read_text(encoding='utf-8'))
-    if data.get('layout_revision') != 6:
-        raise ValueError('Season 2: falsche JSON-Version. Bitte season2.py und season2_data.json gemeinsam aktualisieren (Layout v6).')
+    if data.get('layout_revision') != 7:
+        raise ValueError('Season 2: falsche JSON-Version. Bitte season2.py und season2_data.json gemeinsam aktualisieren (Layout v7).')
     show_coming = season_started(data, now)
-    print(f"Season 2 Layout v6.2: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
+    print(f"Season 2 Layout v7: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
     yield 'season_header', {'content': ''}, [season_banner(folder, data, now)]
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
@@ -268,14 +292,9 @@ def render(folder, now):
             if len('\n'.join(blocks + [block])) > 1900:
                 yield flush()
             blocks.append(block)
-            # Ein neues Albtraum-Diagramm erst verwenden, wenn es tatsächlich existiert.
-            # Keine Season-1-Bosse automatisch in Season 2 übernehmen.
-            if name == 'Albtraum' and month.get('nightmare_image'):
-                path = folder / month['nightmare_image']
-                if not path.is_file():
-                    raise FileNotFoundError(f'Albtraum-Diagramm fehlt: {path}')
+            if name == 'Albtraum' and month.get('nightmare'):
                 yield flush()
-                yield prefix + '_albtraum', {'content': ''}, [path]
+                yield prefix + '_albtraum', {'content': ''}, [nightmare(folder, month['nightmare'])]
         if blocks:
             yield flush()
 
