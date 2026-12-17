@@ -14,8 +14,9 @@
               "date": "2026-12-16",
               "show_date": false,
               "notes": [
-                "Ein fünfter kostenloser Charakterplatz wird freigeschaltet."
-              ]
+                "Ein fünfter kostenloser Charakterplatz steht zur Verfügung."
+              ],
+              "released": true
             }
           ]
         ],
@@ -25,22 +26,26 @@
             {
               "text": "Unterstützungsmissionen ab Stufe 10",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true
             },
             {
               "text": "Zwei Ausrüstungssets",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true
             },
             {
               "text": "Schnellabschluss regionaler Quests ab Stufe 45",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true
             },
             {
               "text": "Unterstützung für bestehende Charaktere",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true
             }
           ]
         ],
@@ -49,20 +54,21 @@
           [
             "**Eroberung – Normal & Schwer**",
             {
-              "text": "Cradle of Nihility",
+              "text": "Wiege des Nichts",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true
             },
             {
-              "text": "Dying Dramata’s Nest",
+              "text": "Nest des Toten Dramatha",
               "date": "2026-12-23"
             },
             {
-              "text": "Hall of Illusion",
+              "text": "Illusionskorridor",
               "date": "2027-01-13"
             },
             {
-              "text": "Azure Breath Island",
+              "text": "Insel des Blauatems",
               "date": "2027-01-20"
             }
           ]
@@ -71,23 +77,20 @@
           "Transzendenz",
           [
             {
-              "text": "Submerged Life Temple · Stufen 1–2",
+              "text": "Versunkener Lebenstempel · Stufen 1–2",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Stufe 3 folgt später."
+              ]
             },
             {
-              "text": "*Stufe 3 folgt später.*",
-              "auto_release": false,
-              "bullet": false
-            },
-            {
-              "text": "Mirror of Scarlet Desire · Stufen 1–2",
-              "date": "2027-02-03"
-            },
-            {
-              "text": "*Stufe 3 folgt später.*",
-              "auto_release": false,
-              "bullet": false
+              "text": "Roter Spiegel des Verlangens · Stufen 1–2",
+              "date": "2027-02-03",
+              "notes": [
+                "Stufe 3 folgt später."
+              ]
             }
           ]
         ],
@@ -96,19 +99,21 @@
           [
             "**Neuer Arkana-Platz**",
             {
-              "text": "Scales · 6. Platz",
+              "text": "Waage · 6. Platz",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true
             },
             "",
             "**Seteffekte**",
             {
-              "text": "Drei neue Seteffekte",
+              "text": "Bestrafung · Protektion · Unbeugsamkeit",
               "date": "2026-12-16",
               "show_date": false,
               "notes": [
                 "2er- und 4er-Seteffekte gleichzeitig nutzbar."
-              ]
+              ],
+              "released": true
             },
             "",
             "**Neue Attributtypen**",
@@ -124,7 +129,9 @@
             "**Neue Tafel**",
             {
               "text": "Marchutan",
-              "auto_release": false
+              "date": "2026-12-16",
+              "show_date": false,
+              "released": true
             }
           ]
         ],
@@ -134,10 +141,14 @@
             {
               "text": "Überarbeitung des Abyss-Korridors",
               "date": "2026-12-16",
-              "show_date": false
+              "show_date": false,
+              "released": true,
+              "notes": [
+                "Zugang über die eigene Fraktionsbasis · Belohnungen aus Truhen."
+              ]
             },
             {
-              "text": "Middle Abyss",
+              "text": "Mittlere Ebene des Abyss",
               "date": "2026-12-30",
               "notes": [
                 "Bodenkämpfe ohne Flugmöglichkeit"
@@ -158,7 +169,7 @@
       "title": "JANUAR 2027",
       "sections": [
         [
-          "Housing",
+          "Behausungen",
           [
             {
               "text": "**Eigenes Anwesen**",
@@ -186,7 +197,7 @@
           "Weihestätte",
           [
             {
-              "text": "**Chalice of Muspel**",
+              "text": "**Kelch von Muspel**",
               "date": "2027-01-27",
               "notes": [
                 "10 Spieler"
@@ -194,17 +205,17 @@
             },
             {
               "text": "Einfach · Normal · Schwer",
-              "auto_release": false,
               "notes": [
                 "Freischaltung der einzelnen Schwierigkeitsgrade noch nicht bestätigt."
               ],
-              "bullet": false
+              "bullet": false,
+              "kind": "info"
             }
           ]
         ]
       ]
     }
   ],
-  "translation_note": "Hinweis: Die offiziellen deutschen Bezeichnungen einiger Spielinhalte stehen noch aus und werden nach Veröffentlichung ergänzt.",
-  "release_note": "Änderungen an Inhalten und Veröffentlichungsterminen vorbehalten."
+  "release_note": "Änderungen an Inhalten und Veröffentlichungsterminen vorbehalten.",
+  "layout_revision": 6
 }
