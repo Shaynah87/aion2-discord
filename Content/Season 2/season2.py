@@ -93,17 +93,10 @@ def banner(folder, title, index):
     return path
 
 
-def format_line(line, now, show_coming=True):
-    """Geplante Releases beim täglichen Lauf ab 09:00 Uhr (Berlin) freigeben.
-
-    date: geplantes Veröffentlichungsdatum (ISO), optional.
-    release_at: abweichender, ausdrücklich hinterlegter Zeitpunkt, optional.
-    released: true = manuell freigegeben, auch bei unbekanntem Datum.
-    auto_release: false = keine automatische Freigabe.
-    show_date: false = nach Freigabe kein Datum (Inhalt zum Saisonstart).
-    """
-    if isinstance(line, str):
-        return line
+def release_status(line, now):
+    """Return (release date, released). Plain text and info have no release status."""
+    if isinstance(line, str) or line.get('kind') == 'info':
+        return None, True
     from datetime import date, datetime, time
     from zoneinfo import ZoneInfo
     tz = ZoneInfo('Europe/Berlin')
@@ -120,22 +113,93 @@ def format_line(line, now, show_coming=True):
     released = bool(line.get('released', False)) or (
         line.get('auto_release', True) and target is not None and local >= target
     )
+    return day, released
+
+
+def format_line(line, now):
+    if isinstance(line, str):
+        return line
+    if line.get('kind') == 'info':
+        return line['text']
+    day, released = release_status(line, now)
     result = line['text']
-    if released:
-        if day and line.get('show_date', True):
-            result += f' *({day:%d.%m.%Y})*'
-    else:
-        if day and line.get('show_date', True):
-            result += f' ({day:%d.%m.%Y})'
-        if show_coming:
-            result += ' 🔸 **Kommend**'
+    if day and line.get('show_date', True):
+        result += f' *({day:%d.%m.%Y})*' if released else f' ({day:%d.%m.%Y})'
     return result
+
+
+def quote_line(line, name, now):
+    text = format_line(line, now)
+    if not text:
+        return ['> ']
+    plain = (isinstance(line, dict) and (line.get('bullet') is False or line.get('kind') == 'info'))
+    prefix = '> ' if plain or text.startswith(('**', '*', '★')) or name == 'Albtraum' else '> • '
+    result = [prefix + text]
+    if isinstance(line, dict):
+        result.extend('> *' + note + '*' for note in line.get('notes', []))
+    return result
+
+
+def quote_section(lines, name, now, show_coming):
+    """Group upcoming entries once per category, keeping their notes with them."""
+    if not show_coming:
+        return [q for line in lines for q in quote_line(line, name, now)]
+    groups = []
+    heading, entries = None, []
+    for line in lines:
+        if isinstance(line, str) and not line.strip():
+            continue
+        if isinstance(line, str) and line.startswith('**') and line.endswith('**'):
+            if heading is not None or entries:
+                groups.append((heading, entries))
+            heading, entries = line, []
+        elif ((isinstance(line, dict) and line.get('kind') == 'info') or
+              (isinstance(line, str) and line.startswith('*') and not line.startswith('**'))):
+            if entries:
+                entries[-1][1].append(line)
+            else:
+                entries.append([line, []])
+        else:
+            entries.append([line, []])
+    if heading is not None or entries:
+        groups.append((heading, entries))
+
+    def render_groups(want_released, keep_headings=True):
+        output = []
+        for title, items in groups:
+            selected = [(entry, details) for entry, details in items
+                        if release_status(entry, now)[1] == want_released]
+            if not selected:
+                continue
+            if output:
+                output.append('> ')
+            if title and keep_headings:
+                output.extend(quote_line(title, name, now))
+            for entry, details in selected:
+                output.extend(quote_line(entry, name, now))
+                for detail in details:
+                    output.extend(quote_line(detail, name, now))
+        return output
+
+    # A single shared subheading (e.g. Eroberung) stays above both groups.
+    shared = len(groups) == 1 and groups[0][0] is not None
+    available = render_groups(True, not shared)
+    coming = render_groups(False, not shared)
+    if not coming:
+        return [q for line in lines for q in quote_line(line, name, now)]
+    output = quote_line(groups[0][0], name, now) if shared else []
+    output.extend(available)
+    if available:
+        output.append('> ')
+    output.append('> **🔸 Kommend 🔸**')
+    output.extend(coming)
+    return output
 
 
 def render(folder, now):
     data = json.loads((folder / 'season2_data.json').read_text(encoding='utf-8'))
     show_coming = season_started(data, now)
-    print(f"Season 2 Layout v3: Kommend-Anzeige {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
+    print(f"Season 2 Layout v5: Kommend-Gruppierung {'aktiv' if show_coming else 'ausgeblendet'}", flush=True)
     yield 'season_header', {'content': ''}, [season_banner(folder, data, now)]
     if data.get('translation_note'):
         yield 'translation_note', {'content': '*' + data['translation_note'] + '*'}, []
@@ -156,20 +220,7 @@ def render(folder, now):
                 return (f'{prefix}_part_{part:02}', {'content': body}, [])
         for name, lines in sections:
             is_subsection = name == 'Expedition – Schwer' and i == 1
-            quoted = []
-            for line in lines:
-                text = format_line(line, now, show_coming=show_coming)
-                # Untertitel, kursive Hinweise und Sternstufen ohne Aufzählungspunkt.
-                if text == '':
-                    quoted.append('> ')
-                elif (isinstance(line, dict) and line.get('bullet') is False) or text.startswith(('**', '*', '★')) or name == 'Albtraum':
-                    quoted.append('> ' + text)
-                else:
-                    quoted.append('> • ' + text)
-                # Zusatzhinweise gehören direkt zum Inhalt (kein eigener Release).
-                if isinstance(line, dict):
-                    for note in line.get('notes', []):
-                        quoted.append('> *' + note + '*')
+            quoted = quote_section(lines, name, now, show_coming)
             if is_subsection and blocks:
                 blocks[-1] += '\n> \n> **Schwer**\n' + '\n'.join(quoted)
                 continue
