@@ -168,7 +168,8 @@
     "6b21665a03e3ccd0832496a3",
     "6b2299f3d4b102091101fc07",
     "6b2358eb8df10071f94e5557",
-    "6b234e163eeac2bb562110ea"
+    "6b234e163eeac2bb562110ea",
+    "6b258ebb53352fcf6f9089ac"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -740,6 +741,12 @@
       "hash": "60028ea32305dace2f6d0f2b0015410ca2033e84b23a7d1b5cedfb895e53a66e",
       "missing_checks": 0,
       "title": "Konto-Einschränkungen | 17. Dezember"
+    },
+    "6b258ebb53352fcf6f9089ac": {
+      "discord_message_id": "1583574831897510020",
+      "hash": "1724f26edc712bb8db392256ede375f7b64745cbb21ca3f1abec03f8e4f68b89",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Vorschau auf das Update am 23. Dezember (Mi.)"
     }
   }
 }
