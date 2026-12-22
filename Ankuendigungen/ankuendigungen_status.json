@@ -169,7 +169,8 @@
     "6b2299f3d4b102091101fc07",
     "6b2358eb8df10071f94e5557",
     "6b234e163eeac2bb562110ea",
-    "6b258ebb53352fcf6f9089ac"
+    "6b258ebb53352fcf6f9089ac",
+    "6b29047f180fd380b8a0c5bd"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -747,6 +748,12 @@
       "hash": "ec3d48b2ca5d6262a25238fdb635b5f130dd97c8f0aac416406fe8713b7fa119",
       "missing_checks": 0,
       "title": "[Hinweis] Vorschau auf das Update am 23. Dezember (Mi.)"
+    },
+    "6b29047f180fd380b8a0c5bd": {
+      "discord_message_id": "1584888597994283059",
+      "hash": "120567a5ffed1c5ae13581abf631c47265439a13db55586466035df4f5222b4d",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wartungsarbeiten | 22. Dezember (PST) / 23. Dezember (MEZ)"
     }
   }
 }
