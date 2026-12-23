@@ -170,7 +170,8 @@
     "6b2358eb8df10071f94e5557",
     "6b234e163eeac2bb562110ea",
     "6b258ebb53352fcf6f9089ac",
-    "6b29047f180fd380b8a0c5bd"
+    "6b29047f180fd380b8a0c5bd",
+    "6b2b0a2ec79ec954350eef5b"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -754,6 +755,12 @@
       "hash": "120567a5ffed1c5ae13581abf631c47265439a13db55586466035df4f5222b4d",
       "missing_checks": 0,
       "title": "[Mitteilung] Wartungsarbeiten | 22. Dezember (PST) / 23. Dezember (MEZ)"
+    },
+    "6b2b0a2ec79ec954350eef5b": {
+      "discord_message_id": "1585092395933110425",
+      "hash": "0cd068caa931773204b33da07d4472456a624b791c843de90ac177242e278874",
+      "missing_checks": 0,
+      "title": "Kontosanktionen | 22. Dezember"
     }
   }
 }
