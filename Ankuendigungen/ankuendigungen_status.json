@@ -172,7 +172,8 @@
     "6b258ebb53352fcf6f9089ac",
     "6b29047f180fd380b8a0c5bd",
     "6b2b0a2ec79ec954350eef5b",
-    "6b2b664bbd9b407bf0d5890a"
+    "6b2b664bbd9b407bf0d5890a",
+    "6b2b716f7dc4a5a93506c9a9"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -768,6 +769,12 @@
       "hash": "72cd10740e03870683c689bdad017bfcbe5282176b3e46f9b81e8b36ad948798",
       "missing_checks": 0,
       "title": "Konto-Einschränkungen | 23. Dezember"
+    },
+    "6b2b716f7dc4a5a93506c9a9": {
+      "discord_message_id": "1585220739638890650",
+      "hash": "5c2987fada536b81d8d8d14d5492209eda289633e0571878194926c3e6f51321",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Verteilung der Titel für „Jagd auf Ludra“"
     }
   }
 }
