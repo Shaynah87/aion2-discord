@@ -171,7 +171,8 @@
     "6b234e163eeac2bb562110ea",
     "6b258ebb53352fcf6f9089ac",
     "6b29047f180fd380b8a0c5bd",
-    "6b2b0a2ec79ec954350eef5b"
+    "6b2b0a2ec79ec954350eef5b",
+    "6b2b664bbd9b407bf0d5890a"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -761,6 +762,12 @@
       "hash": "775e6b39f4677471c1473bcad348f9aa0a81ac62348139e2cf59134fb5d4202c",
       "missing_checks": 0,
       "title": "Kontosanktionen | 22. Dezember"
+    },
+    "6b2b664bbd9b407bf0d5890a": {
+      "discord_message_id": "1585205576189616189",
+      "hash": "72cd10740e03870683c689bdad017bfcbe5282176b3e46f9b81e8b36ad948798",
+      "missing_checks": 0,
+      "title": "Konto-Einschränkungen | 23. Dezember"
     }
   }
 }
