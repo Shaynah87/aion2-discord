@@ -173,7 +173,8 @@
     "6b29047f180fd380b8a0c5bd",
     "6b2b0a2ec79ec954350eef5b",
     "6b2b664bbd9b407bf0d5890a",
-    "6b2b716f7dc4a5a93506c9a9"
+    "6b2b716f7dc4a5a93506c9a9",
+    "6b224500b91033e0fd946778"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -775,6 +776,12 @@
       "hash": "66d8ff96c8178c57346b73a371beef667289f1171d55e778929dc5371ee39281",
       "missing_checks": 0,
       "title": "[Mitteilung] Verteilung der Titel für „Jagd auf Ludra“"
+    },
+    "6b224500b91033e0fd946778": {
+      "discord_message_id": "1585492511202222313",
+      "hash": "2b781559f53a19f0956956ae3816a18221bb794ccc7cc81141cdb3ef2b4b021a",
+      "missing_checks": 0,
+      "title": "[Hinweis] 16. Dezember (Mi.) Neue Skin-Produkte"
     }
   }
 }
