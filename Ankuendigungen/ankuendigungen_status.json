@@ -175,7 +175,8 @@
     "6b2b664bbd9b407bf0d5890a",
     "6b2b716f7dc4a5a93506c9a9",
     "6b224500b91033e0fd946778",
-    "6b2d9f703cacd66f246fbefc"
+    "6b2d9f703cacd66f246fbefc",
+    "6b2db389331846ee36e48989"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -789,6 +790,12 @@
       "hash": "2703ddcf618714f94c6c490aa501c568ea34c1f1b84d47a46cb0ef3d9efcfa96",
       "missing_checks": 0,
       "title": "[Mitteilung] Neues zu den verschärften Maßnahmen gegen Echtgeldhandel (RMT) | 24. Dezember (PST)"
+    },
+    "6b2db389331846ee36e48989": {
+      "discord_message_id": "1585817086997958799",
+      "hash": "9ec6075e36fd44fe164dbc43f18ea210f7da8d47edc255cbda2edb764198c9a4",
+      "missing_checks": 0,
+      "title": "Kontosanktionen | 24. Dezember (PST)"
     }
   }
 }
