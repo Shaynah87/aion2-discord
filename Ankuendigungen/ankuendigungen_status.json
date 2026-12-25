@@ -174,7 +174,8 @@
     "6b2b0a2ec79ec954350eef5b",
     "6b2b664bbd9b407bf0d5890a",
     "6b2b716f7dc4a5a93506c9a9",
-    "6b224500b91033e0fd946778"
+    "6b224500b91033e0fd946778",
+    "6b2d9f703cacd66f246fbefc"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -782,6 +783,12 @@
       "hash": "2b781559f53a19f0956956ae3816a18221bb794ccc7cc81141cdb3ef2b4b021a",
       "missing_checks": 0,
       "title": "[Hinweis] 16. Dezember (Mi.) Neue Skin-Produkte"
+    },
+    "6b2d9f703cacd66f246fbefc": {
+      "discord_message_id": "1585809622139150418",
+      "hash": "2703ddcf618714f94c6c490aa501c568ea34c1f1b84d47a46cb0ef3d9efcfa96",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Neues zu den verschärften Maßnahmen gegen Echtgeldhandel (RMT) | 24. Dezember (PST)"
     }
   }
 }
