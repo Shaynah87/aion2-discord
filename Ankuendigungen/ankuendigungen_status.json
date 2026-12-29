@@ -176,7 +176,8 @@
     "6b2b716f7dc4a5a93506c9a9",
     "6b224500b91033e0fd946778",
     "6b2d9f703cacd66f246fbefc",
-    "6b2db389331846ee36e48989"
+    "6b2db389331846ee36e48989",
+    "6b3392b01252642c842def4f"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -796,6 +797,12 @@
       "hash": "9ec6075e36fd44fe164dbc43f18ea210f7da8d47edc255cbda2edb764198c9a4",
       "missing_checks": 0,
       "title": "Kontosanktionen | 24. Dezember (PST)"
+    },
+    "6b3392b01252642c842def4f": {
+      "discord_message_id": "1587425215426855059",
+      "hash": "4c15dc53b3468afd470497439efaa97d2bc5ca33d7f374e884ed8a8653821841",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wartungsarbeiten | 29. Dezember (PST) / 30. Dezember (MEZ)"
     }
   }
 }
