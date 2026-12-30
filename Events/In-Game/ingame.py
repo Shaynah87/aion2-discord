@@ -13,5 +13,6 @@ EVENTS = (
     {'id': 'wachstumsunterstuetzung', 'name': 'Wachstumsunterstützung für Saison 2', 'start': '2026-12-16', 'end': '2027-03-10', 'date_label': '16.12.2026–10.03.2027', 'custom_id': 'event:details:wachstumsunterstuetzung', 'maintenance': True},
     {'id': 'neujahrs_unterstuetzungstruhen', 'name': 'Frohes neues Jahr – Unterstützungstruhen', 'start': '2026-12-30', 'end': '2027-01-20', 'date_label': '30.12.2026–20.01.2027', 'custom_id': 'event:details:neujahrs_unterstuetzungstruhen', 'maintenance': True},
     {'id': 'abyss_boost_2027', 'name': 'Abyss-Boost-Event', 'start': '2026-12-30', 'end': '2027-01-20', 'date_label': '30.12.2026–20.01.2027', 'custom_id': 'event:details:abyss_boost_2027', 'maintenance': True},
+    {'id': 'weihnachts_adventskalender', 'name': 'Adventskalender (Spielpost)', 'start': '2026-12-16', 'end': '2027-01-01T08:59:00+01:00', 'date_label': '16.12.2026–01.01.2027', 'custom_id': 'event:details:weihnachts_adventskalender'},
 )
 
