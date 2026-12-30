@@ -180,7 +180,8 @@
     "6b3392b01252642c842def4f",
     "6b349de0792f576aeb656697",
     "6b33865423bba581b998f6b6",
-    "6b2c8250f318e8f4a6e27cbf"
+    "6b2c8250f318e8f4a6e27cbf",
+    "6b34bcacc79ec954350eefa5"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -824,6 +825,12 @@
       "hash": "af3e8308701702c8fa6340d88ffafbb4e8dc8cd1080dcbeeb524abce40aec5d5",
       "missing_checks": 0,
       "title": "Winterfest-Twitch-Drops: 30. Dezember – 5. Januar (PST)"
+    },
+    "6b34bcacc79ec954350eefa5": {
+      "discord_message_id": "1587776198883410025",
+      "hash": "365ed63205e15f685a046cadf7c2332747ba8a94d9615d3cfb63eee44f7219b5",
+      "missing_checks": 0,
+      "title": "[Mitteilung] Wiederherstellung von hergestellter Ausrüstung nach der Vererbung auf Ausrüstung des Uralten Naturgeists"
     }
   }
 }
