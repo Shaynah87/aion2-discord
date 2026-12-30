@@ -1,3 +1,4 @@
+
 # Events/Anwesenheit/anwesenheitslisten.py
 
 CATEGORY_ID = "anwesenheitslisten"
@@ -9,6 +10,7 @@ EVENTS = (
     {'id': 'chronik_zweite_reise', 'name': 'Chronik der zweiten Reise', 'start': '2026-12-16', 'end': '2027-01-20', 'date_label': '16.12.2026–20.01.2027', 'custom_id': 'event:details:chronik_zweite_reise', 'maintenance': True},
     {'id': 'wundervoller_winter', 'name': 'Beginn eines wundervollen Winters', 'start': '2026-12-16', 'end': '2027-01-06', 'date_label': '16.12.2026–06.01.2027', 'custom_id': 'event:details:wundervoller_winter', 'maintenance': True},
     {'id': 'frohes_winterfest', 'name': 'Frohes Winterfest', 'start': '2026-12-16', 'end': '2026-12-30', 'date_label': '16.12.2026–30.12.2026', 'custom_id': 'event:details:frohes_winterfest', 'maintenance': True},
+    {'id': 'neue_reise_des_lichts', 'name': '2027: Eine neue Reise des Lichts', 'start': '2026-12-30', 'end': '2027-02-03', 'date_label': '30.12.2026–03.02.2027', 'custom_id': 'event:details:neue_reise_des_lichts', 'maintenance': True},
 )
 
 
