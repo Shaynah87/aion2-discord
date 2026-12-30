@@ -179,7 +179,8 @@
     "6b2db389331846ee36e48989",
     "6b3392b01252642c842def4f",
     "6b349de0792f576aeb656697",
-    "6b33865423bba581b998f6b6"
+    "6b33865423bba581b998f6b6",
+    "6b2c8250f318e8f4a6e27cbf"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -817,6 +818,12 @@
       "hash": "e2a51144f300e8ebdd9c1708d9361992867f2010207d9993934213f3c3d1820e",
       "missing_checks": 0,
       "title": "[Mitteilung] Server-Matchmaking | 30.12. (Mi.)"
+    },
+    "6b2c8250f318e8f4a6e27cbf": {
+      "discord_message_id": "1587734764197126206",
+      "hash": "af3e8308701702c8fa6340d88ffafbb4e8dc8cd1080dcbeeb524abce40aec5d5",
+      "missing_checks": 0,
+      "title": "Winterfest-Twitch-Drops: 30. Dezember – 5. Januar (PST)"
     }
   }
 }
