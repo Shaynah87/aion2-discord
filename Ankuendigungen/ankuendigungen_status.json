@@ -181,7 +181,8 @@
     "6b349de0792f576aeb656697",
     "6b33865423bba581b998f6b6",
     "6b2c8250f318e8f4a6e27cbf",
-    "6b34bcacc79ec954350eefa5"
+    "6b34bcacc79ec954350eefa5",
+    "6b3627a0792f576aeb65678d"
   ],
   "managed": {
     "6ac932a8eea53f5d6dbcfbc3": {
@@ -831,6 +832,12 @@
       "hash": "365ed63205e15f685a046cadf7c2332747ba8a94d9615d3cfb63eee44f7219b5",
       "missing_checks": 0,
       "title": "[Mitteilung] Wiederherstellung von hergestellter Ausrüstung nach der Vererbung auf Ausrüstung des Uralten Naturgeists"
+    },
+    "6b3627a0792f576aeb65678d": {
+      "discord_message_id": "1588142418501308447",
+      "hash": "e6a1a9ab280767e25752b63f0b25a2bd92ce1a89e254a95b349b92ed3178be80",
+      "missing_checks": 0,
+      "title": "Konto-Einschränkungen | 31. Dezember"
     }
   }
 }
